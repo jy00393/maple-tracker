@@ -7455,7 +7455,7 @@
    "name": "Black Friday 2026!",
    "category": "sale",
    "liveDate": "2026-11-22T16:00:00Z",
-   "fetchedAt": "2026-11-28T01:29:08.217Z",
+   "fetchedAt": "2026-11-28T15:35:15.808Z",
    "pv": 7,
    "events": [
     {
@@ -8017,7 +8017,7 @@
    "name": "[Completed] Scheduled Minor Patch - November 19, 2026",
    "category": "maintenance",
    "liveDate": "2026-11-19T12:00:32Z",
-   "fetchedAt": "2026-11-28T01:29:08.217Z",
+   "fetchedAt": "2026-11-28T15:35:15.808Z",
    "pv": 7,
    "events": [
     {
@@ -8055,7 +8055,7 @@
    "name": "Maple Memo: Developer’s Note Regarding Event World: Quanah Adjustment",
    "category": "general",
    "liveDate": "2026-11-19T05:00:00Z",
-   "fetchedAt": "2026-11-28T01:29:08.217Z",
+   "fetchedAt": "2026-11-28T15:35:15.808Z",
    "pv": 7,
    "events": [],
    "sunny": [],
@@ -8065,7 +8065,7 @@
    "name": "[Completed] Unscheduled Quanah World Channel Maintenance - November 20, 2026",
    "category": "maintenance",
    "liveDate": "2026-11-20T18:21:08Z",
-   "fetchedAt": "2026-11-28T01:29:08.217Z",
+   "fetchedAt": "2026-11-28T15:35:15.808Z",
    "pv": 7,
    "events": [
     {
@@ -8093,7 +8093,7 @@
    "name": "Merch Available for Pre-Order",
    "category": "general",
    "liveDate": "2026-11-25T13:00:00Z",
-   "fetchedAt": "2026-11-28T01:29:08.217Z",
+   "fetchedAt": "2026-11-28T15:35:15.808Z",
    "pv": 7,
    "events": [
     {
