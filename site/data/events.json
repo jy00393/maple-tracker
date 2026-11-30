@@ -1,23 +1,6 @@
 {
  "events": [
   {
-   "id": "46661-premium-coloring-prism-and-prism-color-restore",
-   "title": "Premium Coloring Prism and Prism Color Restore",
-   "start": "2026-11-07T08:00:00.000Z",
-   "end": "2026-11-09T07:59:00.000Z",
-   "startApprox": false,
-   "endApprox": false,
-   "afterMaintenance": false,
-   "raw": "PST (UTC -8): Saturday, November 7 12:00 AM - Sunday, November 8 11:59 PM",
-   "resets": [],
-   "postId": 46661,
-   "postName": "MapleStory Cash Shop Update: Nov. 4",
-   "liveDate": "2026-11-03T16:00:01Z",
-   "category": "sale",
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/sale/46661"
-  },
-  {
    "id": "42415-item-burning-plus",
    "title": "Item Burning Plus",
    "start": "2026-06-17T00:00:00.000Z",
