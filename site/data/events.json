@@ -317,23 +317,6 @@
    "url": "https://www.nexon.com/maplestory/news/events/45330"
   },
   {
-   "id": "47826-completed-scheduled-game-update-november-11-2026",
-   "title": "[Completed] Scheduled Game Update - November 11, 2026",
-   "start": "2026-11-11T13:00:00.000Z",
-   "end": "2026-11-11T22:00:00.000Z",
-   "startApprox": false,
-   "endApprox": false,
-   "afterMaintenance": false,
-   "raw": "starting on Wednesday, November 11, 2026 at 5:00 AM PST (8:00 AM EST / 2:00 PM CET / 12:00 AM AEDT November 12). We anti",
-   "resets": [],
-   "postId": 47826,
-   "postName": "[Completed] Scheduled Game Update - November 11, 2026",
-   "liveDate": "2026-11-09T17:20:12Z",
-   "category": "maintenance",
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/maintenance/47826"
-  },
-  {
    "id": "44597-night-of-the-yeti",
    "title": "Night of the Yeti",
    "start": "2026-10-14T00:00:00.000Z",
@@ -2303,28 +2286,6 @@
   }
  ],
  "sunny": [
-  {
-   "date": "2026-11-29",
-   "perks": [
-    "50% off Ability resets",
-    "Treasure Hunter EXP x3",
-    "50% off Spell Trace Enhancements",
-    "1+1 Star Force upon a successful enhancement at 10-Star or below.",
-    "Can reach up to 12 Stars. Excludes Superior Equipment.",
-    "+250% Monster Park Clear EXP",
-    "Does not apply to the Extreme Monster Parker quest.",
-    "[HEXA Matrix] When Main Stat is Lv. 5+, the enhancement chance is increased 20%.",
-    "Multiplied by the existing enhancement chance.",
-    "5x chance to get Magnificent Soul from Soul Shards",
-    "+100% chance to register a new monster in Monster Collection",
-    "Mysterious Monsterbloom (x3): Untradable, Permanent .",
-    "Can be claimed 1 time per account.",
-    "Select ‘Special Sunny Sunday Gifts for All’ from the Event List and click ‘Participate’ to claim. Can be claimed until November 29, 2026 at 11:59 PM UTC.",
-    "Cannot be claimed in Challenger World.",
-    "Elite monster appearance increase",
-    "Elite Monsters summoned by a Rune of Darkness or when an Elite Boss appears are not affected."
-   ]
-  },
   {
    "date": "2026-12-06",
    "perks": [
