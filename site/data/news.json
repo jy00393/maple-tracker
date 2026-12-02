@@ -1,6 +1,26 @@
 {
- "feedCount": 481,
+ "feedCount": 483,
  "items": [
+  {
+   "id": 48745,
+   "name": "MapleStory Cash Shop Update: Dec. 2",
+   "category": "sale",
+   "liveDate": "2026-12-01T16:00:00Z",
+   "summary": "SHINE, Sengoku, Jianghu, Anima, Explorer, Cygnus, and Hero Collections, Gachapon Update, and more!",
+   "featured": true,
+   "isClassic": false,
+   "url": "https://www.nexon.com/maplestory/news/sale/48745"
+  },
+  {
+   "id": 48936,
+   "name": "Classic World Cash Shop Update: Dec. 2",
+   "category": "sale",
+   "liveDate": "2026-12-01T16:00:00Z",
+   "summary": "Mystery Fashion Crate Update!",
+   "featured": true,
+   "isClassic": true,
+   "url": "https://www.nexon.com/maplestory/news/sale/48936"
+  },
   {
    "id": 49021,
    "name": "Merch Available for Pre-Order",
@@ -37,7 +57,7 @@
    "category": "sale",
    "liveDate": "2026-11-22T16:00:00Z",
    "summary": "Check out every sale coming all week long during Black Friday 2026!",
-   "featured": true,
+   "featured": false,
    "isClassic": false,
    "url": "https://www.nexon.com/maplestory/news/sale/47555"
   },
@@ -47,7 +67,7 @@
    "category": "sale",
    "liveDate": "2026-11-22T16:00:00Z",
    "summary": "Black Friday Mystery Fashion Crate, Mystery Styles, Black Friday Daily Deals, and more!",
-   "featured": true,
+   "featured": false,
    "isClassic": true,
    "url": "https://www.nexon.com/maplestory/news/sale/48409"
   },
@@ -1480,26 +1500,6 @@
    "featured": false,
    "isClassic": false,
    "url": "https://www.nexon.com/maplestory/news/events/41133"
-  },
-  {
-   "id": 41138,
-   "name": "[Updated 6/30] v.269 - Ride the Lightning Patch Notes",
-   "category": "update",
-   "liveDate": "2026-06-16T16:30:00Z",
-   "summary": "Click here to read the patch notes for v.269 -  Ride the Lightning update.",
-   "featured": true,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/update/41138"
-  },
-  {
-   "id": 41224,
-   "name": "Cash Shop Update for June 17",
-   "category": "sale",
-   "liveDate": "2026-06-16T16:00:00Z",
-   "summary": "Mythic Star Style Box, Challenger EXP Duo Coupon, Premium Surprise Style Box, Genesis Pass, and more!",
-   "featured": false,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/sale/41224"
   }
  ]
 }
