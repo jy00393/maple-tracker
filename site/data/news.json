@@ -1,6 +1,26 @@
 {
- "feedCount": 483,
+ "feedCount": 485,
  "items": [
+  {
+   "id": 49181,
+   "name": "Hearth and Hollow Update Preview",
+   "category": "update",
+   "liveDate": "2026-12-02T16:22:13Z",
+   "summary": "Get a preview of the December Update: Hearth and Hollow for MapleStory Classic World!",
+   "featured": true,
+   "isClassic": true,
+   "url": "https://www.nexon.com/maplestory/news/update/49181"
+  },
+  {
+   "id": 49311,
+   "name": "Scheduled Minor Patch - December 3, 2026",
+   "category": "maintenance",
+   "liveDate": "2026-12-01T18:00:53Z",
+   "summary": "We will be performing a scheduled minor patch starting on Thursday, December 3, 2026 at 7:00 AM PST.",
+   "featured": true,
+   "isClassic": false,
+   "url": "https://www.nexon.com/maplestory/news/maintenance/49311"
+  },
   {
    "id": 48745,
    "name": "MapleStory Cash Shop Update: Dec. 2",
@@ -1480,26 +1500,6 @@
    "featured": false,
    "isClassic": false,
    "url": "https://www.nexon.com/maplestory/news/events/41137"
-  },
-  {
-   "id": 41132,
-   "name": "Challenger World and Burning Events!",
-   "category": "events",
-   "liveDate": "2026-06-17T11:11:00Z",
-   "summary": "Challenger World and the Burning Events are back!",
-   "featured": true,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/events/41132"
-  },
-  {
-   "id": 41133,
-   "name": "Operation: Dive",
-   "category": "events",
-   "liveDate": "2026-06-17T11:10:00Z",
-   "summary": "Althea is back with a new, Global MapleStory-exclusive story!",
-   "featured": false,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/events/41133"
   }
  ]
 }
