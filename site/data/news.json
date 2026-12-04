@@ -2,6 +2,26 @@
  "feedCount": 485,
  "items": [
   {
+   "id": 48436,
+   "name": "v.272 Known Issues",
+   "category": "maintenance",
+   "liveDate": "2026-12-03T18:14:40Z",
+   "summary": "Here you’ll find a list of known and resolved issues from the v.272 - Maplayer One update.",
+   "featured": false,
+   "isClassic": false,
+   "url": "https://www.nexon.com/maplestory/news/maintenance/48436"
+  },
+  {
+   "id": 49311,
+   "name": "[Completed] Scheduled Minor Patch - December 3, 2026",
+   "category": "maintenance",
+   "liveDate": "2026-12-03T11:54:53Z",
+   "summary": " The maintenance has been completed and we have extended Cash Shop items in your inventory for 5 hours. ",
+   "featured": false,
+   "isClassic": false,
+   "url": "https://www.nexon.com/maplestory/news/maintenance/49311"
+  },
+  {
    "id": 49181,
    "name": "Hearth and Hollow Update Preview",
    "category": "update",
@@ -10,16 +30,6 @@
    "featured": true,
    "isClassic": true,
    "url": "https://www.nexon.com/maplestory/news/update/49181"
-  },
-  {
-   "id": 49311,
-   "name": "Scheduled Minor Patch - December 3, 2026",
-   "category": "maintenance",
-   "liveDate": "2026-12-01T18:00:53Z",
-   "summary": "We will be performing a scheduled minor patch starting on Thursday, December 3, 2026 at 7:00 AM PST.",
-   "featured": true,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/maintenance/49311"
   },
   {
    "id": 48745,
@@ -60,16 +70,6 @@
    "featured": false,
    "isClassic": true,
    "url": "https://www.nexon.com/maplestory/news/maintenance/49052"
-  },
-  {
-   "id": 48436,
-   "name": "v.272 Known Issues",
-   "category": "maintenance",
-   "liveDate": "2026-11-23T18:14:40Z",
-   "summary": "Here you’ll find a list of known and resolved issues from the v.272 - Maplayer One update.",
-   "featured": false,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/maintenance/48436"
   },
   {
    "id": 47555,

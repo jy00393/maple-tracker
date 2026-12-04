@@ -7900,39 +7900,11 @@
    "sunny": [],
    "shops": []
   },
-  "48440": {
-   "name": "[Completed] Unscheduled Quanah World Channel Maintenance - November 12, 2026",
-   "category": "maintenance",
-   "liveDate": "2026-11-12T17:10:00Z",
-   "fetchedAt": "2026-11-27T12:31:54.279Z",
-   "pv": 7,
-   "events": [
-    {
-     "id": "48440-completed-unscheduled-quanah-world-channel-maintenance-novem",
-     "title": "[Completed] Unscheduled Quanah World Channel Maintenance - November 12, 2026",
-     "start": "2026-11-13T01:20:00.000Z",
-     "end": "2026-11-13T04:20:00.000Z",
-     "startApprox": false,
-     "endApprox": false,
-     "afterMaintenance": false,
-     "raw": "Thursday, November 12, 2026 at 5:20 PM PST (8:20 PM EST / 2:20 AM CET November 13 / 12:20 PM AEDT November 13) . We anti",
-     "resets": [],
-     "postId": 48440,
-     "postName": "[Completed] Unscheduled Quanah World Channel Maintenance - November 12, 2026",
-     "liveDate": "2026-11-12T17:10:00Z",
-     "category": "maintenance",
-     "isClassic": false,
-     "url": "https://www.nexon.com/maplestory/news/maintenance/48440"
-    }
-   ],
-   "sunny": [],
-   "shops": []
-  },
   "48745": {
    "name": "MapleStory Cash Shop Update: Dec. 2",
    "category": "sale",
    "liveDate": "2026-12-01T16:00:00Z",
-   "fetchedAt": "2026-12-03T07:28:19.562Z",
+   "fetchedAt": "2026-12-04T07:58:16.396Z",
    "pv": 7,
    "events": [
     {
@@ -8240,7 +8212,7 @@
    "name": "Merch Available for Pre-Order",
    "category": "general",
    "liveDate": "2026-11-25T13:00:00Z",
-   "fetchedAt": "2026-12-03T07:28:19.562Z",
+   "fetchedAt": "2026-12-04T07:58:16.396Z",
    "pv": 7,
    "events": [
     {
@@ -8265,15 +8237,15 @@
    "shops": []
   },
   "49311": {
-   "name": "Scheduled Minor Patch - December 3, 2026",
+   "name": "[Completed] Scheduled Minor Patch - December 3, 2026",
    "category": "maintenance",
-   "liveDate": "2026-12-01T18:00:53Z",
-   "fetchedAt": "2026-12-03T07:28:19.562Z",
+   "liveDate": "2026-12-03T11:54:53Z",
+   "fetchedAt": "2026-12-04T07:58:16.396Z",
    "pv": 7,
    "events": [
     {
-     "id": "49311-scheduled-minor-patch-december-3-2026",
-     "title": "Scheduled Minor Patch - December 3, 2026",
+     "id": "49311-completed-scheduled-minor-patch-december-3-2026",
+     "title": "[Completed] Scheduled Minor Patch - December 3, 2026",
      "start": "2026-12-03T15:00:00.000Z",
      "end": "2026-12-03T20:00:00.000Z",
      "startApprox": false,
@@ -8282,8 +8254,8 @@
      "raw": "starting on Thursday , December 3 , 2026 at 7:00 AM PST (10:00 AM EST / 4:00 PM CET / 2:00 AM AEDT December 4). We antic",
      "resets": [],
      "postId": 49311,
-     "postName": "Scheduled Minor Patch - December 3, 2026",
-     "liveDate": "2026-12-01T18:00:53Z",
+     "postName": "[Completed] Scheduled Minor Patch - December 3, 2026",
+     "liveDate": "2026-12-03T11:54:53Z",
      "category": "maintenance",
      "isClassic": false,
      "url": "https://www.nexon.com/maplestory/news/maintenance/49311"
