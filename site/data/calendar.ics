@@ -165,25 +165,6 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sunny-2026-12-06@maple-tracker
-DTSTAMP:20261206T000000Z
-DTSTART:20261206T000000Z
-DTEND:20261207T000000Z
-SUMMARY:Sunny Sunday: 30% off Star Force enhancements
-DESCRIPTION:Shining Star Force Time\n30% off Star Force enhancements\nMesos
-  used to safeguard are not eligible for the 30% discount.\n30% reduced cha
- nce of item destruction when enhancing items at 21 Stars or below\n2x Sol 
- Erda when hunting\nSol Erda obtained through other methods is not increase
- d.\n+250% Monster Park Clear EXP\nDoes not apply to the Extreme Monster Pa
- rker quest.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sunny Sunday: 30% off Star Force enhancements: tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sunny-2026-12-13@maple-tracker
 DTSTAMP:20261213T000000Z
 DTSTART:20261213T000000Z
