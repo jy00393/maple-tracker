@@ -1,6 +1,16 @@
 {
- "feedCount": 485,
+ "feedCount": 486,
  "items": [
+  {
+   "id": 49783,
+   "name": "Scheduled Game Update - December 9, 2026",
+   "category": "maintenance",
+   "liveDate": "2026-12-07T18:41:06Z",
+   "summary": "MapleStory Classic World will be performing a scheduled maintenance starting on Wednesday, December 9, 2026 at 7:00 AM PST (10:00 AM EST / 4:00 PM CET / 2:00 AM AEDT December 10).",
+   "featured": true,
+   "isClassic": true,
+   "url": "https://www.nexon.com/maplestory/news/maintenance/49783"
+  },
   {
    "id": 48436,
    "name": "v.272 Known Issues",
@@ -1490,16 +1500,6 @@
    "featured": true,
    "isClassic": false,
    "url": "https://www.nexon.com/maplestory/news/events/41369"
-  },
-  {
-   "id": 41137,
-   "name": "Now Available: Erel Light!",
-   "category": "events",
-   "liveDate": "2026-06-17T11:12:00Z",
-   "summary": "The Savior of Light is here, and you can earn special rewards in the SHINE: The Power of Starlight event!",
-   "featured": false,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/events/41137"
   }
  ]
 }
