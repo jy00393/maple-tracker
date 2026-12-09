@@ -1,6 +1,36 @@
 {
- "feedCount": 486,
+ "feedCount": 489,
  "items": [
+  {
+   "id": 49093,
+   "name": "MapleStory Cash Shop Update: Dec. 9",
+   "category": "sale",
+   "liveDate": "2026-12-08T16:00:00Z",
+   "summary": "Premium Surprise Style Box Update, Royal Styles Update, and more!",
+   "featured": true,
+   "isClassic": false,
+   "url": "https://www.nexon.com/maplestory/news/sale/49093"
+  },
+  {
+   "id": 49176,
+   "name": "Classic World Cash Shop Update: Dec. 9",
+   "category": "sale",
+   "liveDate": "2026-12-08T16:00:00Z",
+   "summary": "Holiday Aurora Stamp Deals, Mystery Styles, and more!",
+   "featured": true,
+   "isClassic": true,
+   "url": "https://www.nexon.com/maplestory/news/sale/49176"
+  },
+  {
+   "id": 49578,
+   "name": "December Update: Hearth and Hollow Patch Notes",
+   "category": "update",
+   "liveDate": "2026-12-08T15:55:00Z",
+   "summary": "Click here to read the patch notes for the December Update: Hearth and Hollow.",
+   "featured": false,
+   "isClassic": true,
+   "url": "https://www.nexon.com/maplestory/news/update/49578"
+  },
   {
    "id": 49783,
    "name": "Scheduled Game Update - December 9, 2026",
@@ -1470,36 +1500,6 @@
    "featured": false,
    "isClassic": false,
    "url": "https://www.nexon.com/maplestory/news/general/42254"
-  },
-  {
-   "id": 42253,
-   "name": "[Completed] Unscheduled Channel Maintenance - June 20, 2026",
-   "category": "maintenance",
-   "liveDate": "2026-06-20T23:00:00Z",
-   "summary": "The unscheduled channel maintenance has been completed.",
-   "featured": false,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/maintenance/42253"
-  },
-  {
-   "id": 42252,
-   "name": "[Completed] Emergency Maintenance - June 20, 2026",
-   "category": "maintenance",
-   "liveDate": "2026-06-20T18:30:00Z",
-   "summary": "[Updated 6/20 at 10:40 PM PDT] The maintenance has been completed and we have extended Cash Shop items in your inventory for 4 hours.",
-   "featured": false,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/maintenance/42252"
-  },
-  {
-   "id": 41369,
-   "name": "Miracle Summer 2026",
-   "category": "events",
-   "liveDate": "2026-06-18T18:00:00Z",
-   "summary": "Miracle Summer will take place Friday, June 26 through Wednesday, July 1 (UTC), with each day giving double Rank-Up chances for different slots of equipment!",
-   "featured": true,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/events/41369"
   }
  ]
 }
