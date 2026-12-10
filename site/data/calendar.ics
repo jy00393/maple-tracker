@@ -9,21 +9,6 @@ X-WR-CALDESC:Event ends\, maintenance\, Sunny Sundays\, season deadlines an
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:49021-the-maplestory-collection-end@maple-tracker
-DTSTAMP:20261125T130000Z
-DTSTART:20261209T200000Z
-DTEND:20261209T210000Z
-SUMMARY:Ends: The MapleStory Collection
-DESCRIPTION:Merch Available for Pre-Order\nhttps://www.nexon.com/maplestory
- /news/general/49021
-URL:https://www.nexon.com/maplestory/news/general/49021
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:The MapleStory Collection ends tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:post-47132-20261215T235900Z-end@maple-tracker
 DTSTAMP:20261110T153000Z
 DTSTART:20261215T225900Z

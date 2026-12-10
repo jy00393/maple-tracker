@@ -1,23 +1,6 @@
 {
  "events": [
   {
-   "id": "48863-completed-scheduled-minor-patch-november-19-2026",
-   "title": "[Completed] Scheduled Minor Patch - November 19, 2026",
-   "start": "2026-11-19T13:00:00.000Z",
-   "end": "2026-11-19T21:00:00.000Z",
-   "startApprox": false,
-   "endApprox": false,
-   "afterMaintenance": false,
-   "raw": "starting on Thursday , November 19 , 2026 at 5:00 AM PST (8:00 AM EST / 2:00 PM CET / 12:00 AM AEDT November 20). We ant",
-   "resets": [],
-   "postId": 48863,
-   "postName": "[Completed] Scheduled Minor Patch - November 19, 2026",
-   "liveDate": "2026-11-19T12:00:32Z",
-   "category": "maintenance",
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/maintenance/48863"
-  },
-  {
    "id": "48998-completed-unscheduled-quanah-world-channel-maintenance-novem",
    "title": "[Completed] Unscheduled Quanah World Channel Maintenance - November 20, 2026",
    "start": "2026-11-21T01:00:00.000Z",

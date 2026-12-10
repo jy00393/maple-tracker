@@ -2106,7 +2106,7 @@
    "name": "Brazil Digital ECA Update",
    "category": "general",
    "liveDate": "2026-12-09T16:00:00Z",
-   "fetchedAt": "2026-12-10T03:06:58.803Z",
+   "fetchedAt": "2026-12-10T22:50:31.957Z",
    "pv": 7,
    "events": [],
    "sunny": [],
@@ -7723,7 +7723,7 @@
    "name": "MapleStory Cash Shop Update: Dec. 2",
    "category": "sale",
    "liveDate": "2026-12-01T16:00:00Z",
-   "fetchedAt": "2026-12-10T03:06:58.803Z",
+   "fetchedAt": "2026-12-10T22:50:31.957Z",
    "pv": 7,
    "events": [
     {
@@ -7951,34 +7951,6 @@
    "sunny": [],
    "shops": []
   },
-  "48863": {
-   "name": "[Completed] Scheduled Minor Patch - November 19, 2026",
-   "category": "maintenance",
-   "liveDate": "2026-11-19T12:00:32Z",
-   "fetchedAt": "2026-11-29T07:31:07.041Z",
-   "pv": 7,
-   "events": [
-    {
-     "id": "48863-completed-scheduled-minor-patch-november-19-2026",
-     "title": "[Completed] Scheduled Minor Patch - November 19, 2026",
-     "start": "2026-11-19T13:00:00.000Z",
-     "end": "2026-11-19T21:00:00.000Z",
-     "startApprox": false,
-     "endApprox": false,
-     "afterMaintenance": false,
-     "raw": "starting on Thursday , November 19 , 2026 at 5:00 AM PST (8:00 AM EST / 2:00 PM CET / 12:00 AM AEDT November 20). We ant",
-     "resets": [],
-     "postId": 48863,
-     "postName": "[Completed] Scheduled Minor Patch - November 19, 2026",
-     "liveDate": "2026-11-19T12:00:32Z",
-     "category": "maintenance",
-     "isClassic": false,
-     "url": "https://www.nexon.com/maplestory/news/maintenance/48863"
-    }
-   ],
-   "sunny": [],
-   "shops": []
-  },
   "48911": {
    "name": "v.272 Public Test Server Best Tester Reward Notice",
    "category": "general",
@@ -8059,7 +8031,7 @@
    "name": "MapleStory Cash Shop Update: Dec. 9",
    "category": "sale",
    "liveDate": "2026-12-08T16:00:00Z",
-   "fetchedAt": "2026-12-10T03:06:58.803Z",
+   "fetchedAt": "2026-12-10T22:50:31.957Z",
    "pv": 7,
    "events": [
     {
@@ -8308,7 +8280,7 @@
    "name": "[Completed] Scheduled Minor Patch - December 3, 2026",
    "category": "maintenance",
    "liveDate": "2026-12-03T11:54:53Z",
-   "fetchedAt": "2026-12-10T03:06:58.803Z",
+   "fetchedAt": "2026-12-10T22:50:31.957Z",
    "pv": 7,
    "events": [
     {
