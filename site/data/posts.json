@@ -2106,7 +2106,7 @@
    "name": "Brazil Digital ECA Update",
    "category": "general",
    "liveDate": "2026-12-09T16:00:00Z",
-   "fetchedAt": "2026-12-10T22:50:31.957Z",
+   "fetchedAt": "2026-12-11T15:11:50.540Z",
    "pv": 7,
    "events": [],
    "sunny": [],
@@ -3229,10 +3229,10 @@
    "shops": []
   },
   "44348": {
-   "name": "Special Petite Luna Pets",
+   "name": "Special Petite Luna Pets (September 2026)",
    "category": "sale",
    "liveDate": "2026-09-09T13:00:00Z",
-   "fetchedAt": "2026-11-27T16:43:19.252Z",
+   "fetchedAt": "2026-12-11T15:11:50.540Z",
    "pv": 7,
    "events": [
     {
@@ -3246,7 +3246,7 @@
      "raw": "PDT (UTC -7): Wednesday, September 9 (After Maintenance) - Wednesday, October 7 4:59 PM",
      "resets": [],
      "postId": 44348,
-     "postName": "Special Petite Luna Pets",
+     "postName": "Special Petite Luna Pets (September 2026)",
      "liveDate": "2026-09-09T13:00:00Z",
      "category": "sale",
      "isClassic": false,
@@ -3263,7 +3263,7 @@
      "raw": "PDT (UTC -7): Wednesday, September 9 (After Maintenance) - Wednesday, October 7 4:59 PM",
      "resets": [],
      "postId": 44348,
-     "postName": "Special Petite Luna Pets",
+     "postName": "Special Petite Luna Pets (September 2026)",
      "liveDate": "2026-09-09T13:00:00Z",
      "category": "sale",
      "isClassic": false,
@@ -3280,7 +3280,7 @@
      "raw": "PDT (UTC -7): Wednesday, September 9 (After Maintenance) - Wednesday, October 7 4:59 PM",
      "resets": [],
      "postId": 44348,
-     "postName": "Special Petite Luna Pets",
+     "postName": "Special Petite Luna Pets (September 2026)",
      "liveDate": "2026-09-09T13:00:00Z",
      "category": "sale",
      "isClassic": false,
@@ -7723,7 +7723,7 @@
    "name": "MapleStory Cash Shop Update: Dec. 2",
    "category": "sale",
    "liveDate": "2026-12-01T16:00:00Z",
-   "fetchedAt": "2026-12-10T22:50:31.957Z",
+   "fetchedAt": "2026-12-11T15:11:50.540Z",
    "pv": 7,
    "events": [
     {
@@ -8031,7 +8031,7 @@
    "name": "MapleStory Cash Shop Update: Dec. 9",
    "category": "sale",
    "liveDate": "2026-12-08T16:00:00Z",
-   "fetchedAt": "2026-12-10T22:50:31.957Z",
+   "fetchedAt": "2026-12-11T15:11:50.540Z",
    "pv": 7,
    "events": [
     {
@@ -8280,7 +8280,7 @@
    "name": "[Completed] Scheduled Minor Patch - December 3, 2026",
    "category": "maintenance",
    "liveDate": "2026-12-03T11:54:53Z",
-   "fetchedAt": "2026-12-10T22:50:31.957Z",
+   "fetchedAt": "2026-12-11T15:11:50.540Z",
    "pv": 7,
    "events": [
     {
