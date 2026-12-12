@@ -1,118 +1,5 @@
 {
  "posts": {
-  "42333": {
-   "name": "Cash Shop Update for July 15",
-   "category": "sale",
-   "liveDate": "2026-07-14T16:30:00Z",
-   "fetchedAt": "2026-11-28T01:29:08.217Z",
-   "pv": 7,
-   "events": [
-    {
-     "id": "42333-premium-surprise-style-box",
-     "title": "Premium Surprise Style Box",
-     "start": "2026-07-08T08:00:00.000Z",
-     "end": "2026-07-29T07:59:00.000Z",
-     "startApprox": false,
-     "endApprox": false,
-     "afterMaintenance": false,
-     "raw": "PDT (UTC -7): Wednesday, July 8 1:00 AM - Wednesday, July 29 12:59 AM",
-     "resets": [],
-     "postId": 42333,
-     "postName": "Cash Shop Update for July 15",
-     "liveDate": "2026-07-14T16:30:00Z",
-     "category": "sale",
-     "isClassic": false,
-     "url": "https://www.nexon.com/maplestory/news/sale/42333"
-    },
-    {
-     "id": "42333-royal-style-coupons",
-     "title": "Royal Style Coupons",
-     "start": "2026-07-08T08:00:00.000Z",
-     "end": "2026-07-29T07:59:00.000Z",
-     "startApprox": false,
-     "endApprox": false,
-     "afterMaintenance": false,
-     "raw": "PDT (UTC -7): Wednesday, July 8 1:00 AM - Wednesday, July 29 12:59 AM",
-     "resets": [],
-     "postId": 42333,
-     "postName": "Cash Shop Update for July 15",
-     "liveDate": "2026-07-14T16:30:00Z",
-     "category": "sale",
-     "isClassic": false,
-     "url": "https://www.nexon.com/maplestory/news/sale/42333"
-    },
-    {
-     "id": "42333-gachapon-update",
-     "title": "Gachapon Update",
-     "start": "2026-07-01T08:00:00.000Z",
-     "end": "2026-07-29T07:59:00.000Z",
-     "startApprox": false,
-     "endApprox": false,
-     "afterMaintenance": false,
-     "raw": "PDT (UTC -7): Wednesday, July 1 1:00 AM - Wednesday, July 29 12:59 AM",
-     "resets": [],
-     "postId": 42333,
-     "postName": "Cash Shop Update for July 15",
-     "liveDate": "2026-07-14T16:30:00Z",
-     "category": "sale",
-     "isClassic": false,
-     "url": "https://www.nexon.com/maplestory/news/sale/42333"
-    },
-    {
-     "id": "42333-star-stamp-shop-season-3",
-     "title": "Star Stamp Shop Season 3",
-     "start": "2026-06-17T00:00:00.000Z",
-     "end": "2026-10-28T07:59:00.000Z",
-     "startApprox": true,
-     "endApprox": false,
-     "afterMaintenance": true,
-     "raw": "PDT (UTC -7): Wednesday, June 17 (After Maintenance) - Wednesday, October 28 12:59 AM",
-     "resets": [],
-     "postId": 42333,
-     "postName": "Cash Shop Update for July 15",
-     "liveDate": "2026-07-14T16:30:00Z",
-     "category": "sale",
-     "isClassic": false,
-     "url": "https://www.nexon.com/maplestory/news/sale/42333"
-    },
-    {
-     "id": "42333-mythic-star-style-box",
-     "title": "Mythic Star Style Box",
-     "start": "2026-06-17T00:00:00.000Z",
-     "end": "2026-10-28T07:59:00.000Z",
-     "startApprox": true,
-     "endApprox": false,
-     "afterMaintenance": true,
-     "raw": "PDT (UTC -7): Wednesday, June 17 (After Maintenance) - Wednesday, October 28 12:59 AM",
-     "resets": [],
-     "postId": 42333,
-     "postName": "Cash Shop Update for July 15",
-     "liveDate": "2026-07-14T16:30:00Z",
-     "category": "sale",
-     "isClassic": false,
-     "url": "https://www.nexon.com/maplestory/news/sale/42333"
-    },
-    {
-     "id": "42333-challenger-exp-duo-coupon",
-     "title": "Challenger EXP Duo Coupon",
-     "start": "2026-06-17T00:00:00.000Z",
-     "end": "2026-09-07T07:59:00.000Z",
-     "startApprox": true,
-     "endApprox": false,
-     "afterMaintenance": true,
-     "raw": "PDT (UTC -7): Wednesday, June 17 (End of Maintenance) - Monday, September 7 12:59 AM",
-     "resets": [],
-     "postId": 42333,
-     "postName": "Cash Shop Update for July 15",
-     "liveDate": "2026-07-14T16:30:00Z",
-     "category": "sale",
-     "isClassic": false,
-     "url": "https://www.nexon.com/maplestory/news/sale/42333"
-    }
-   ],
-   "sunny": [],
-   "shops": []
-  },
   "42359": {
    "name": "Try the Kinesis Demo!",
    "category": "general",
@@ -2106,7 +1993,7 @@
    "name": "Brazil Digital ECA Update",
    "category": "general",
    "liveDate": "2026-12-09T16:00:00Z",
-   "fetchedAt": "2026-12-11T15:11:50.540Z",
+   "fetchedAt": "2026-12-12T09:38:45.288Z",
    "pv": 7,
    "events": [],
    "sunny": [],
@@ -7971,34 +7858,6 @@
    "sunny": [],
    "shops": []
   },
-  "48998": {
-   "name": "[Completed] Unscheduled Quanah World Channel Maintenance - November 20, 2026",
-   "category": "maintenance",
-   "liveDate": "2026-11-20T18:21:08Z",
-   "fetchedAt": "2026-11-30T08:28:19.286Z",
-   "pv": 7,
-   "events": [
-    {
-     "id": "48998-completed-unscheduled-quanah-world-channel-maintenance-novem",
-     "title": "[Completed] Unscheduled Quanah World Channel Maintenance - November 20, 2026",
-     "start": "2026-11-21T01:00:00.000Z",
-     "end": "2026-11-21T03:00:00.000Z",
-     "startApprox": false,
-     "endApprox": false,
-     "afterMaintenance": false,
-     "raw": "Friday, November 20, 2026 at 5:00 PM PST (8:00 PM EST / 2:00 AM CET November 21 / 12:00 PM AEDT November 21) . We antici",
-     "resets": [],
-     "postId": 48998,
-     "postName": "[Completed] Unscheduled Quanah World Channel Maintenance - November 20, 2026",
-     "liveDate": "2026-11-20T18:21:08Z",
-     "category": "maintenance",
-     "isClassic": false,
-     "url": "https://www.nexon.com/maplestory/news/maintenance/48998"
-    }
-   ],
-   "sunny": [],
-   "shops": []
-  },
   "49021": {
    "name": "Merch Available for Pre-Order",
    "category": "general",
@@ -8031,7 +7890,7 @@
    "name": "MapleStory Cash Shop Update: Dec. 9",
    "category": "sale",
    "liveDate": "2026-12-08T16:00:00Z",
-   "fetchedAt": "2026-12-11T15:11:50.540Z",
+   "fetchedAt": "2026-12-12T09:38:45.288Z",
    "pv": 7,
    "events": [
     {
@@ -8280,7 +8139,7 @@
    "name": "[Completed] Scheduled Minor Patch - December 3, 2026",
    "category": "maintenance",
    "liveDate": "2026-12-03T11:54:53Z",
-   "fetchedAt": "2026-12-11T15:11:50.540Z",
+   "fetchedAt": "2026-12-12T09:38:45.288Z",
    "pv": 7,
    "events": [
     {
