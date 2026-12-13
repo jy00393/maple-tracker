@@ -1,15 +1,5 @@
 {
  "posts": {
-  "42359": {
-   "name": "Try the Kinesis Demo!",
-   "category": "general",
-   "liveDate": "2026-07-15T16:00:00Z",
-   "fetchedAt": "2026-11-28T01:29:08.217Z",
-   "pv": 7,
-   "events": [],
-   "sunny": [],
-   "shops": []
-  },
   "42364": {
    "name": "Sign Up for Global MapleStory Classic World Closed Online Test #2",
    "category": "general",
@@ -1993,7 +1983,7 @@
    "name": "Brazil Digital ECA Update",
    "category": "general",
    "liveDate": "2026-12-09T16:00:00Z",
-   "fetchedAt": "2026-12-12T09:38:45.288Z",
+   "fetchedAt": "2026-12-13T04:30:53.150Z",
    "pv": 7,
    "events": [],
    "sunny": [],
@@ -7890,7 +7880,7 @@
    "name": "MapleStory Cash Shop Update: Dec. 9",
    "category": "sale",
    "liveDate": "2026-12-08T16:00:00Z",
-   "fetchedAt": "2026-12-12T09:38:45.288Z",
+   "fetchedAt": "2026-12-13T04:30:53.150Z",
    "pv": 7,
    "events": [
     {
@@ -8139,7 +8129,7 @@
    "name": "[Completed] Scheduled Minor Patch - December 3, 2026",
    "category": "maintenance",
    "liveDate": "2026-12-03T11:54:53Z",
-   "fetchedAt": "2026-12-12T09:38:45.288Z",
+   "fetchedAt": "2026-12-13T04:30:53.150Z",
    "pv": 7,
    "events": [
     {
