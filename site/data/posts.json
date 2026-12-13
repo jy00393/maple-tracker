@@ -1,33 +1,5 @@
 {
  "posts": {
-  "42364": {
-   "name": "Sign Up for Global MapleStory Classic World Closed Online Test #2",
-   "category": "general",
-   "liveDate": "2026-07-16T16:00:00Z",
-   "fetchedAt": "2026-11-28T01:29:08.217Z",
-   "pv": 7,
-   "events": [
-    {
-     "id": "42364-sign-up-for-global-maplestory-classic-world-closed-online-te",
-     "title": "Sign Up for Global MapleStory Classic World Closed Online Test #2",
-     "start": null,
-     "end": "2026-07-29T23:59:00.000Z",
-     "startApprox": true,
-     "endApprox": true,
-     "afterMaintenance": false,
-     "raw": "until Wednesday, July 29, 2026",
-     "resets": [],
-     "postId": 42364,
-     "postName": "Sign Up for Global MapleStory Classic World Closed Online Test #2",
-     "liveDate": "2026-07-16T16:00:00Z",
-     "category": "general",
-     "isClassic": false,
-     "url": "https://www.nexon.com/maplestory/news/general/42364"
-    }
-   ],
-   "sunny": [],
-   "shops": []
-  },
   "42415": {
    "name": "[Updated 9/9] v.270 - Ride the Lightning Patch Notes",
    "category": "update",
@@ -1692,16 +1664,6 @@
    "sunny": [],
    "shops": []
   },
-  "42797": {
-   "name": "Maple Memo: Addressing the Unique tier Familiar Boss Damage Potential",
-   "category": "general",
-   "liveDate": "2026-07-16T15:00:00Z",
-   "fetchedAt": "2026-11-28T01:29:08.217Z",
-   "pv": 7,
-   "events": [],
-   "sunny": [],
-   "shops": []
-  },
   "42846": {
    "name": "Summer Ethereal Atelier: Lucky Turtles",
    "category": "sale",
@@ -1983,7 +1945,7 @@
    "name": "Brazil Digital ECA Update",
    "category": "general",
    "liveDate": "2026-12-09T16:00:00Z",
-   "fetchedAt": "2026-12-13T04:30:53.150Z",
+   "fetchedAt": "2026-12-13T21:42:02.324Z",
    "pv": 7,
    "events": [],
    "sunny": [],
@@ -7880,7 +7842,7 @@
    "name": "MapleStory Cash Shop Update: Dec. 9",
    "category": "sale",
    "liveDate": "2026-12-08T16:00:00Z",
-   "fetchedAt": "2026-12-13T04:30:53.150Z",
+   "fetchedAt": "2026-12-13T21:42:02.324Z",
    "pv": 7,
    "events": [
     {
