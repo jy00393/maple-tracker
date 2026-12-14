@@ -1,23 +1,6 @@
 {
  "events": [
   {
-   "id": "47292-premium-coloring-prism-and-prism-color-restore",
-   "title": "Premium Coloring Prism and Prism Color Restore",
-   "start": "2026-11-21T08:00:00.000Z",
-   "end": "2026-11-23T07:59:00.000Z",
-   "startApprox": false,
-   "endApprox": false,
-   "afterMaintenance": false,
-   "raw": "UTC: Saturday, November 21 8:00 AM - Monday, November 23 7:59 AM",
-   "resets": [],
-   "postId": 47292,
-   "postName": "MapleStory Cash Shop Update: Nov. 18",
-   "liveDate": "2026-11-17T16:00:01Z",
-   "category": "sale",
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/sale/47292"
-  },
-  {
    "id": "47555-doorbuster-black-friday-lucky-box-monday",
    "title": "Doorbuster: Black Friday Lucky Box (Monday)",
    "start": "2026-11-23T08:00:00.000Z",
