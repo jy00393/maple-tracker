@@ -1,6 +1,26 @@
 {
- "feedCount": 489,
+ "feedCount": 491,
  "items": [
+  {
+   "id": 50250,
+   "name": "Scheduled Game Update - December 16, 2026",
+   "category": "maintenance",
+   "liveDate": "2026-12-14T18:00:52Z",
+   "summary": "We will be performing a scheduled game update starting on Wednesday, December 16, 2026 at 5:00 AM PST.",
+   "featured": true,
+   "isClassic": false,
+   "url": "https://www.nexon.com/maplestory/news/maintenance/50250"
+  },
+  {
+   "id": 50025,
+   "name": "Quanah World Cash Shop!",
+   "category": "sale",
+   "liveDate": "2026-12-14T16:00:00Z",
+   "summary": "Look your best when taking on the Battlesim!",
+   "featured": true,
+   "isClassic": false,
+   "url": "https://www.nexon.com/maplestory/news/sale/50025"
+  },
   {
    "id": 42854,
    "name": "Brazil Digital ECA Update",
@@ -23,7 +43,7 @@
   },
   {
    "id": 49093,
-   "name": "MapleStory Cash Shop Update: Dec. 9",
+   "name": "[Update Dec 14] MapleStory Cash Shop Update: Dec. 9",
    "category": "sale",
    "liveDate": "2026-12-08T16:00:00Z",
    "summary": "Premium Surprise Style Box Update, Royal Styles Update, and more!",
@@ -1480,26 +1500,6 @@
    "featured": false,
    "isClassic": false,
    "url": "https://www.nexon.com/maplestory/news/maintenance/42255"
-  },
-  {
-   "id": 41450,
-   "name": "Cash Shop Update for June 24",
-   "category": "sale",
-   "liveDate": "2026-06-23T16:00:00Z",
-   "summary": "Philosopher's Book and more!",
-   "featured": false,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/sale/41450"
-  },
-  {
-   "id": 42254,
-   "name": "Compensation for the 6/20 Unscheduled Maintenance",
-   "category": "general",
-   "liveDate": "2026-06-22T18:40:00Z",
-   "summary": "We apologize for the inconvenience experienced by the players due to the Kronos World downtime, channel maintenance, and issues using certain content after the v.269 patch.",
-   "featured": false,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/general/42254"
   }
  ]
 }
