@@ -9,6 +9,76 @@ X-WR-CALDESC:Event ends\, maintenance\, Sunny Sundays\, season deadlines an
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:49130-miracle-time-start@maple-tracker
+DTSTAMP:20261215T155700Z
+DTSTART:20261225T000000Z
+DURATION:PT30M
+SUMMARY:Starts: Miracle Time
+DESCRIPTION:v.273 - Maplayer One Part 2 Patch Notes\nhttps://www.nexon.com/
+ maplestory/news/update/49130
+URL:https://www.nexon.com/maplestory/news/update/49130
+END:VEVENT
+BEGIN:VEVENT
+UID:49130-operation-ultima-chapter-iii-start@maple-tracker
+DTSTAMP:20261215T155700Z
+DTSTART:20270113T000000Z
+DURATION:PT30M
+SUMMARY:Starts: Operation Ultima: Chapter III
+DESCRIPTION:v.273 - Maplayer One Part 2 Patch Notes\nhttps://www.nexon.com/
+ maplestory/news/update/49130
+URL:https://www.nexon.com/maplestory/news/update/49130
+END:VEVENT
+BEGIN:VEVENT
+UID:49130-shadow-supplies-iii-start@maple-tracker
+DTSTAMP:20261215T155700Z
+DTSTART:20270113T000000Z
+DURATION:PT30M
+SUMMARY:Starts: Shadow Supplies III
+DESCRIPTION:v.273 - Maplayer One Part 2 Patch Notes\nhttps://www.nexon.com/
+ maplestory/news/update/49130
+URL:https://www.nexon.com/maplestory/news/update/49130
+END:VEVENT
+BEGIN:VEVENT
+UID:49130-ultima-artifact-hunt-start@maple-tracker
+DTSTAMP:20261215T155700Z
+DTSTART:20270113T000000Z
+DURATION:PT30M
+SUMMARY:Starts: Ultima Artifact Hunt
+DESCRIPTION:v.273 - Maplayer One Part 2 Patch Notes\nhttps://www.nexon.com/
+ maplestory/news/update/49130
+URL:https://www.nexon.com/maplestory/news/update/49130
+END:VEVENT
+BEGIN:VEVENT
+UID:49130-twenteena-s-re-invasion-start@maple-tracker
+DTSTAMP:20261215T155700Z
+DTSTART:20270127T000000Z
+DURATION:PT30M
+SUMMARY:Starts: Twenteena's Re-Invasion
+DESCRIPTION:v.273 - Maplayer One Part 2 Patch Notes\nhttps://www.nexon.com/
+ maplestory/news/update/49130
+URL:https://www.nexon.com/maplestory/news/update/49130
+END:VEVENT
+BEGIN:VEVENT
+UID:49130-momentum-pass-plus-start@maple-tracker
+DTSTAMP:20261215T155700Z
+DTSTART:20270113T000000Z
+DURATION:PT30M
+SUMMARY:Starts: Momentum Pass Plus
+DESCRIPTION:v.273 - Maplayer One Part 2 Patch Notes\nhttps://www.nexon.com/
+ maplestory/news/update/49130
+URL:https://www.nexon.com/maplestory/news/update/49130
+END:VEVENT
+BEGIN:VEVENT
+UID:49130-kroma-s-classified-genesis-intel-start@maple-tracker
+DTSTAMP:20261215T155700Z
+DTSTART:20261216T140000Z
+DURATION:PT30M
+SUMMARY:Starts: Kroma’s Classified Genesis Intel
+DESCRIPTION:v.273 - Maplayer One Part 2 Patch Notes\nhttps://www.nexon.com/
+ maplestory/news/update/49130
+URL:https://www.nexon.com/maplestory/news/update/49130
+END:VEVENT
+BEGIN:VEVENT
 UID:post-47132-20261215T235900Z-end@maple-tracker
 DTSTAMP:20261110T153000Z
 DTSTART:20261215T225900Z
@@ -39,20 +109,74 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:49130-miracle-time-end@maple-tracker
+DTSTAMP:20261215T155700Z
+DTSTART:20261225T225900Z
+DTEND:20261225T235900Z
+SUMMARY:Ends: Miracle Time
+DESCRIPTION:v.273 - Maplayer One Part 2 Patch Notes\nhttps://www.nexon.com/
+ maplestory/news/update/49130
+URL:https://www.nexon.com/maplestory/news/update/49130
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Miracle Time ends tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-49130-20270112T235900Z-end@maple-tracker
+DTSTAMP:20261215T155700Z
+DTSTART:20270112T225900Z
+DTEND:20270112T235900Z
+SUMMARY:Ends: 3 things from v.273 - Maplayer One Part 2 Patch Notes
+DESCRIPTION:Shadow Supplies II\nUltima Squad\nMomentum Pass\n\nv.273 - Mapl
+ ayer One Part 2 Patch Notes\nhttps://www.nexon.com/maplestory/news/update/
+ 49130
+URL:https://www.nexon.com/maplestory/news/update/49130
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 things from v.273 - Maplayer One Part 2 Patch Notes end tomor
+ row
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:post-47132-20270209T235900Z-end@maple-tracker
 DTSTAMP:20261110T153000Z
 DTSTART:20270209T225900Z
 DTEND:20270209T235900Z
-SUMMARY:Ends: 11 things from v.272 - Maplayer One Patch Notes
-DESCRIPTION:OPERATION ULTIMA EVENTS\nOperation Ultima: Chapter 1\nUltima Re
- port\nEtherion Relics\nShadow Bounties\nBounty Coin Shop\nAlliance Credit 
- Shop\nOperation Ultima Meso Shop\nArthur’s Equipment Rental\nGenesis Pas
- s Plus\nCharacter Creation Guide\n\nv.272 - Maplayer One Patch Notes\nhttp
- s://www.nexon.com/maplestory/news/update/47132
+SUMMARY:Ends: 2 things from v.272 - Maplayer One Patch Notes
+DESCRIPTION:OPERATION ULTIMA EVENTS\nOperation Ultima: Chapter 1\n\nv.272 -
+  Maplayer One Patch Notes\nhttps://www.nexon.com/maplestory/news/update/47
+ 132
 URL:https://www.nexon.com/maplestory/news/update/47132
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:11 things from v.272 - Maplayer One Patch Notes end tomorrow
+DESCRIPTION:2 things from v.272 - Maplayer One Patch Notes end tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-49130-20270209T235900Z-end@maple-tracker
+DTSTAMP:20261215T155700Z
+DTSTART:20270209T225900Z
+DTEND:20270209T235900Z
+SUMMARY:Ends: 26 things from v.273 - Maplayer One Part 2 Patch Notes
+DESCRIPTION:Ultima Report\nEtherion Relics\nShadow Bounties\nBounty Coin Sh
+ op\nAlliance Credit Shop\nOperation Ultima Meso Shop\nArthur’s Equipment
+  Rental\nGenesis Pass Plus\nCharacter Creation Guide\nZealot’s Crucible\
+ nOperation: Re-Dive\nKroma Pack\nEpisodes\nOperation: Re-Dive Dungeon\nRec
+ ord Shop\nMystic Frontier Champions\nFamiliar Adventure\nOperation Ultima:
+  Chapter I\nOperation Ultima: Chapter II\nOperation Ultima: Chapter III\nS
+ hadow Supplies III\nUltima Artifact Hunt\nSeason Boss: Mayrin\nHaezel’s 
+ Request\nTwenteena's Re-Invasion\nMomentum Pass Plus\n\nv.273 - Maplayer O
+ ne Part 2 Patch Notes (also in v.272 - Maplayer One Patch Notes)\nhttps://
+ www.nexon.com/maplestory/news/update/49130
+URL:https://www.nexon.com/maplestory/news/update/49130
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:26 things from v.273 - Maplayer One Part 2 Patch Notes end tomo
+ rrow
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
@@ -67,8 +191,8 @@ DESCRIPTION:Challenger World\nChallenger World Shop\nNew Season Boss: Mayri
  n\nDefeat Mayrin Event\nReturning Boss: Kai\nSol Janus Skill Support\nChal
  lenger Pass\nArcane Seal\nHyper Burning MAX\nHyper Blink\nBeyond Burning\n
  Item Burning Plus\n\n[Update Dec 4] Maplayer One Challenger World and Burn
- ing Events! (also in v.272 - Maplayer One Patch Notes)\nhttps://www.nexon.
- com/maplestory/news/events/47305
+ ing Events! (also in v.272 - Maplayer One Patch Notes\; v.273 - Maplayer O
+ ne Part 2 Patch Notes)\nhttps://www.nexon.com/maplestory/news/events/47305
 URL:https://www.nexon.com/maplestory/news/events/47305
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -84,7 +208,8 @@ DTSTART:20270209T225900Z
 DTEND:20270209T235900Z
 SUMMARY:Ends: New Recruit Support Mission
 DESCRIPTION:Now Available: Lethe\, Sovereign of Oaths! (also in v.272 - Map
- layer One Patch Notes)\nhttps://www.nexon.com/maplestory/news/events/47306
+ layer One Patch Notes\; v.273 - Maplayer One Part 2 Patch Notes)\nhttps://
+ www.nexon.com/maplestory/news/events/47306
 URL:https://www.nexon.com/maplestory/news/events/47306
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -99,11 +224,27 @@ DTSTART:20270308T225900Z
 DTEND:20270308T235900Z
 SUMMARY:Ends: Quanah Maple Point Shop
 DESCRIPTION:Adventure in Event World: Quanah! (also in v.272 - Maplayer One
-  Patch Notes)\nhttps://www.nexon.com/maplestory/news/events/47304
+  Patch Notes\; v.273 - Maplayer One Part 2 Patch Notes)\nhttps://www.nexon
+ .com/maplestory/news/events/47304
 URL:https://www.nexon.com/maplestory/news/events/47304
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Quanah Maple Point Shop ends tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:49130-kroma-s-classified-genesis-intel-end@maple-tracker
+DTSTAMP:20261215T155700Z
+DTSTART:20270308T225900Z
+DTEND:20270308T235900Z
+SUMMARY:Ends: Kroma’s Classified Genesis Intel
+DESCRIPTION:v.273 - Maplayer One Part 2 Patch Notes\nhttps://www.nexon.com/
+ maplestory/news/update/49130
+URL:https://www.nexon.com/maplestory/news/update/49130
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kroma’s Classified Genesis Intel ends tomorrow
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
@@ -116,7 +257,8 @@ SUMMARY:Ends: 7 things from Adventure in Event World: Quanah!
 DESCRIPTION:EVENT WORLD: QUANAH\nQuanah World\nDimensional Skills and Missi
  ons\nProving Fields\nInfinite Dungeon: Battlesim\nHealing Tree Infirmary\n
  Quanah Meso Shop\n\nAdventure in Event World: Quanah! (also in v.272 - Map
- layer One Patch Notes)\nhttps://www.nexon.com/maplestory/news/events/47304
+ layer One Patch Notes\; v.273 - Maplayer One Part 2 Patch Notes)\nhttps://
+ www.nexon.com/maplestory/news/events/47304
 URL:https://www.nexon.com/maplestory/news/events/47304
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -125,19 +267,165 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:47132-luxe-sauna-end@maple-tracker
-DTSTAMP:20261110T153000Z
+UID:49130-quanah-world-leap-end@maple-tracker
+DTSTAMP:20261215T155700Z
+DTSTART:20270309T225900Z
+DTEND:20270309T235900Z
+SUMMARY:Ends: Quanah World Leap
+DESCRIPTION:v.273 - Maplayer One Part 2 Patch Notes\nhttps://www.nexon.com/
+ maplestory/news/update/49130
+URL:https://www.nexon.com/maplestory/news/update/49130
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quanah World Leap ends tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:49130-luxe-sauna-end@maple-tracker
+DTSTAMP:20261215T155700Z
 DTSTART:20270608T225900Z
 DTEND:20270608T235900Z
 SUMMARY:Ends: Luxe Sauna
-DESCRIPTION:v.272 - Maplayer One Patch Notes\nhttps://www.nexon.com/maplest
- ory/news/update/47132
-URL:https://www.nexon.com/maplestory/news/update/47132
+DESCRIPTION:v.273 - Maplayer One Part 2 Patch Notes (also in v.272 - Maplay
+ er One Patch Notes)\nhttps://www.nexon.com/maplestory/news/update/49130
+URL:https://www.nexon.com/maplestory/news/update/49130
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Luxe Sauna ends tomorrow
 TRIGGER:-P1D
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunny-2026-12-20@maple-tracker
+DTSTAMP:20261220T000000Z
+DTSTART:20261220T000000Z
+DTEND:20261221T000000Z
+SUMMARY:Sunny Sunday: 30% off Star Force enhancements
+DESCRIPTION:30% off Star Force enhancements\nMesos used to safeguard are no
+ t eligible for the 30% discount.\n30% reduced chance of item destruction w
+ hen enhancing items at 21 Stars or below\n50% off Ability resets
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunny Sunday: 30% off Star Force enhancements: tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunny-2026-12-27@maple-tracker
+DTSTAMP:20261227T000000Z
+DTSTART:20261227T000000Z
+DTEND:20261228T000000Z
+SUMMARY:Sunny Sunday
+DESCRIPTION:Suspicious Fauxmiliar: Untradable\, Permanent.\nCan be claimed 
+ 1 time per account.\nSelect ‘Sunny Sunday Gifts for All’ from the Even
+ t List and click ‘Participate’ to claim. Can be claimed until December
+  27\, 2026 at 11:59 PM UTC.\n50% drop rate increase for Familiar Cards\n2x
+  Familiar EXP while summoned\n20% Familiar rank-up probability increase\n+
+ 250% Monster Park Clear EXP\nDoes not apply to the Extreme Monster Parker 
+ quest.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunny-2027-01-03@maple-tracker
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T000000Z
+DTEND:20270104T000000Z
+SUMMARY:Sunny Sunday: 30% off Star Force enhancements
+DESCRIPTION:30% off Star Force enhancements\nMesos used to safeguard are no
+ t eligible for the 30% discount.\n30% reduced chance of item destruction w
+ hen enhancing items at 21 Stars or below\n[HEXA Matrix] When Main Stat is 
+ Lv. 5+\, the enhancement chance is increased 20%.\nMultiplied by the exist
+ ing enhancement chance.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunny Sunday: 30% off Star Force enhancements: tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunny-2027-01-10@maple-tracker
+DTSTAMP:20270110T000000Z
+DTSTART:20270110T000000Z
+DTEND:20270111T000000Z
+SUMMARY:Sunny Sunday
+DESCRIPTION:Rune spawn and reuse cooldown reduced.\n+100% Rune EXP buff eff
+ ect\nCombo Kill EXP +300%\n+250% Monster Park Clear EXP\nDoes not apply to
+  the Extreme Monster Parker quest.\n20% Familiar rank-up probability incre
+ ase\nSuspicious Fauxmiliar: Untradable\, Permanent.\nCan be claimed 1 time
+  per account.\nSelect ‘Sunny Sunday Gifts for All’ from the Event List
+  and click ‘Participate’ to claim. Can be claimed until January 10\, 2
+ 027 at 11:59 PM UTC.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunny-2027-01-17@maple-tracker
+DTSTAMP:20270117T000000Z
+DTSTART:20270117T000000Z
+DTEND:20270118T000000Z
+SUMMARY:Sunny Sunday: 30% off Star Force enhancements
+DESCRIPTION:30% off Star Force enhancements\nMesos used to safeguard are no
+ t eligible for the 30% discount.\n30% reduced chance of item destruction w
+ hen enhancing items at 21 Stars or below\nTreasure Hunter EXP x3\n2x Sol E
+ rda when hunting\nSol Erda obtained through other methods is not increased
+ .\n50% off Spell Trace Enhancements
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunny Sunday: 30% off Star Force enhancements: tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunny-2027-01-24@maple-tracker
+DTSTAMP:20270124T000000Z
+DTSTART:20270124T000000Z
+DTEND:20270125T000000Z
+SUMMARY:Sunny Sunday
+DESCRIPTION:Rune spawn and reuse cooldown reduced.\n+100% Rune EXP buff eff
+ ect\nCombo Kill EXP +300%\n+100% chance to register a new monster in Monst
+ er Collection\nMysterious Monsterbloom (x3): Untradable\, Permanent .\nCan
+  be claimed 1 time per account.\nSelect ‘Sunny Sunday Gifts for All’ f
+ rom the Event List and click ‘Participate’ to claim. Can be claimed un
+ til January 24\, 2027 at 11:59 PM UTC.\nNote: Not available in Challenger 
+ World.\nElite monster appearance increase\nElite Monsters summoned by a Ru
+ ne of Darkness or when an Elite Boss appears are not affected.\n50% drop r
+ ate increase for Familiar Cards\n2x Familiar EXP while summoned
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sunny-2027-01-31@maple-tracker
+DTSTAMP:20270131T000000Z
+DTSTART:20270131T000000Z
+DTEND:20270201T000000Z
+SUMMARY:Sunny Sunday: 30% off Star Force enhancements
+DESCRIPTION:30% off Star Force enhancements\nMesos used to safeguard are no
+ t eligible for the 30% discount.\n30% reduced chance of item destruction w
+ hen enhancing items at 21 Stars or below\n50% off Spell Trace Enhancements
+ \n+250% Monster Park Clear EXP\nDoes not apply to the Extreme Monster Park
+ er quest.\n5x chance to get Magnificent Soul from Soul Shards
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunny Sunday: 30% off Star Force enhancements: tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunny-2027-02-07@maple-tracker
+DTSTAMP:20270207T000000Z
+DTSTART:20270207T000000Z
+DTEND:20270208T000000Z
+SUMMARY:Sunny Sunday
+DESCRIPTION:Rune spawn and reuse cooldown reduced.\n+100% Rune EXP buff eff
+ ect\nCombo Kill EXP +300%\nTreasure Hunter EXP x3\n20% Familiar rank-up pr
+ obability increase\nSuspicious Fauxmiliar: Untradable\, Permanent.\nCan be
+  claimed 1 time per account.\nSelect ‘Sunny Sunday Gifts for All’ from
+  the Event List and click ‘Participate’ to claim. Can be claimed until
+  February 7\, 2027 at 11:59 PM UTC .
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:upcoming-reset-scrolls@maple-tracker
@@ -326,8 +614,7 @@ DTSTAMP:20261118T000000Z
 DTSTART:20261118T000000Z
 DURATION:PT15M
 RRULE:FREQ=WEEKLY
-SUMMARY:Weekly reset: Challenger World missions\, Specter Blast\, Shadow Bo
- unties records
+SUMMARY:Weekly reset: Challenger World missions\, Shadow Bounties records
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

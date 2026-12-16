@@ -1,6 +1,36 @@
 {
- "feedCount": 491,
+ "feedCount": 494,
  "items": [
+  {
+   "id": 49301,
+   "name": "MapleStory Cash Shop Update: Dec. 16",
+   "category": "sale",
+   "liveDate": "2026-12-15T16:00:01Z",
+   "summary": "Quanah World Cash Shop, Demon, Resistance, Nova, Flora, Friends, and Transcendent Collections and more!",
+   "featured": true,
+   "isClassic": false,
+   "url": "https://www.nexon.com/maplestory/news/sale/49301"
+  },
+  {
+   "id": 49468,
+   "name": "Classic World Cash Shop Update: Dec. 16",
+   "category": "sale",
+   "liveDate": "2026-12-15T16:00:00Z",
+   "summary": "Holiday Mystery Fashion Crate!",
+   "featured": true,
+   "isClassic": true,
+   "url": "https://www.nexon.com/maplestory/news/sale/49468"
+  },
+  {
+   "id": 49130,
+   "name": "v.273 - Maplayer One Part 2 Patch Notes",
+   "category": "update",
+   "liveDate": "2026-12-15T15:57:00Z",
+   "summary": "Click here to read the patch notes for v.273 -  Maplayer One Part 2 update.",
+   "featured": false,
+   "isClassic": false,
+   "url": "https://www.nexon.com/maplestory/news/update/49130"
+  },
   {
    "id": 50250,
    "name": "Scheduled Game Update - December 16, 2026",
@@ -1470,36 +1500,6 @@
    "featured": false,
    "isClassic": false,
    "url": "https://www.nexon.com/maplestory/news/general/42362"
-  },
-  {
-   "id": 42342,
-   "name": "[Completed] Unscheduled Channel Maintenance - June 26, 2026",
-   "category": "maintenance",
-   "liveDate": "2026-06-26T14:00:00Z",
-   "summary": "The channel maintenance has been completed. Thank you for your patience.",
-   "featured": false,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/maintenance/42342"
-  },
-  {
-   "id": 42322,
-   "name": "Public Test Server Best Tester Reward Notice",
-   "category": "general",
-   "liveDate": "2026-06-25T14:00:00Z",
-   "summary": "Congratulations to the players who were the best testers during the PTS!",
-   "featured": false,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/general/42322"
-  },
-  {
-   "id": 42255,
-   "name": "[Completed] Scheduled Minor Patch Maintenance - June 25, 2026",
-   "category": "maintenance",
-   "liveDate": "2026-06-23T18:30:00Z",
-   "summary": "The maintenance has been completed and we have extended Cash Shop items in your inventory for 12 hours. ",
-   "featured": false,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/maintenance/42255"
   }
  ]
 }

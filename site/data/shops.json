@@ -1,6 +1,6 @@
 {
- "source": "Nexon patch notes (news ids 47132, 47305), read by the 6-hourly job. How coins are earned (Shadow Bounty coins per boss too), who shares them and when items must be used are added by hand where shown.",
- "sourceUrl": "https://www.nexon.com/maplestory/news/update/47132",
+ "source": "Nexon patch notes (news id 49130), read by the 6-hourly job. How coins are earned (Shadow Bounty coins per boss too), who shares them and when items must be used are added by hand where shown.",
+ "sourceUrl": "https://www.nexon.com/maplestory/news/update/49130",
  "shops": [
   {
    "id": "alliance-credit",
@@ -248,10 +248,10 @@
      "limit": 3
     }
    ],
-   "postId": 47132,
-   "postName": "v.272 - Maplayer One Patch Notes",
-   "liveDate": "2026-11-10T15:30:00Z",
-   "url": "https://www.nexon.com/maplestory/news/update/47132"
+   "postId": 49130,
+   "postName": "v.273 - Maplayer One Part 2 Patch Notes",
+   "liveDate": "2026-12-15T15:57:00Z",
+   "url": "https://www.nexon.com/maplestory/news/update/49130"
   },
   {
    "id": "bounty-coin-shop-advanced-bounty-coin",
@@ -320,10 +320,10 @@
      "limit": 1
     }
    ],
-   "postId": 47132,
-   "postName": "v.272 - Maplayer One Patch Notes",
-   "liveDate": "2026-11-10T15:30:00Z",
-   "url": "https://www.nexon.com/maplestory/news/update/47132"
+   "postId": 49130,
+   "postName": "v.273 - Maplayer One Part 2 Patch Notes",
+   "liveDate": "2026-12-15T15:57:00Z",
+   "url": "https://www.nexon.com/maplestory/news/update/49130"
   },
   {
    "id": "bounty-coin-shop-basic-bounty-coin",
@@ -388,10 +388,10 @@
      "limit": 300
     }
    ],
-   "postId": 47132,
-   "postName": "v.272 - Maplayer One Patch Notes",
-   "liveDate": "2026-11-10T15:30:00Z",
-   "url": "https://www.nexon.com/maplestory/news/update/47132"
+   "postId": 49130,
+   "postName": "v.273 - Maplayer One Part 2 Patch Notes",
+   "liveDate": "2026-12-15T15:57:00Z",
+   "url": "https://www.nexon.com/maplestory/news/update/49130"
   },
   {
    "id": "bounty-coin-shop-intermediate-bounty-coin",
@@ -489,10 +489,10 @@
      "per": "week"
     }
    ],
-   "postId": 47132,
-   "postName": "v.272 - Maplayer One Patch Notes",
-   "liveDate": "2026-11-10T15:30:00Z",
-   "url": "https://www.nexon.com/maplestory/news/update/47132"
+   "postId": 49130,
+   "postName": "v.273 - Maplayer One Part 2 Patch Notes",
+   "liveDate": "2026-12-15T15:57:00Z",
+   "url": "https://www.nexon.com/maplestory/news/update/49130"
   },
   {
    "id": "challenger-world-shop-normal",
@@ -786,10 +786,10 @@
      "limit": null
     }
    ],
-   "postId": 47305,
-   "postName": "[Update Dec 4] Maplayer One Challenger World and Burning Events!",
-   "liveDate": "2026-11-11T11:00:01Z",
-   "url": "https://www.nexon.com/maplestory/news/events/47305"
+   "postId": 49130,
+   "postName": "v.273 - Maplayer One Part 2 Patch Notes",
+   "liveDate": "2026-12-15T15:57:00Z",
+   "url": "https://www.nexon.com/maplestory/news/update/49130"
   },
   {
    "id": "challenger-world-shop-special",
@@ -834,10 +834,10 @@
      "limit": 20
     }
    ],
-   "postId": 47305,
-   "postName": "[Update Dec 4] Maplayer One Challenger World and Burning Events!",
-   "liveDate": "2026-11-11T11:00:01Z",
-   "url": "https://www.nexon.com/maplestory/news/events/47305",
+   "postId": 49130,
+   "postName": "v.273 - Maplayer One Part 2 Patch Notes",
+   "liveDate": "2026-12-15T15:57:00Z",
+   "url": "https://www.nexon.com/maplestory/news/update/49130",
    "note": "Nexon's post names one coin for this shop (Challenger Coins) and does not say whether the Special tab uses a different one. Check the tab in game before planning."
   }
  ]
