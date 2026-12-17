@@ -9,6 +9,16 @@ X-WR-CALDESC:Event ends\, maintenance\, Sunny Sundays\, season deadlines an
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:45386-scheduled-cash-shop-maintenance-december-17-2026@maple-tracker
+DTSTAMP:20261216T150000Z
+DTSTART:20261217T130000Z
+DTEND:20261217T160000Z
+SUMMARY:Maintenance: Scheduled Cash Shop Maintenance - December 17\, 2026
+DESCRIPTION:Scheduled Cash Shop Maintenance - December 17\, 2026\nhttps://w
+ ww.nexon.com/maplestory/news/maintenance/45386
+URL:https://www.nexon.com/maplestory/news/maintenance/45386
+END:VEVENT
+BEGIN:VEVENT
 UID:49130-miracle-time-start@maple-tracker
 DTSTAMP:20261215T155700Z
 DTSTART:20261225T000000Z
@@ -67,31 +77,6 @@ SUMMARY:Starts: Momentum Pass Plus
 DESCRIPTION:v.273 - Maplayer One Part 2 Patch Notes\nhttps://www.nexon.com/
  maplestory/news/update/49130
 URL:https://www.nexon.com/maplestory/news/update/49130
-END:VEVENT
-BEGIN:VEVENT
-UID:49130-kroma-s-classified-genesis-intel-start@maple-tracker
-DTSTAMP:20261215T155700Z
-DTSTART:20261216T140000Z
-DURATION:PT30M
-SUMMARY:Starts: Kroma’s Classified Genesis Intel
-DESCRIPTION:v.273 - Maplayer One Part 2 Patch Notes\nhttps://www.nexon.com/
- maplestory/news/update/49130
-URL:https://www.nexon.com/maplestory/news/update/49130
-END:VEVENT
-BEGIN:VEVENT
-UID:post-47132-20261215T235900Z-end@maple-tracker
-DTSTAMP:20261110T153000Z
-DTSTART:20261215T225900Z
-DTEND:20261215T235900Z
-SUMMARY:Ends: 2 things from v.272 - Maplayer One Patch Notes
-DESCRIPTION:Shadow Supplies\nSpecter Blast\n\nv.272 - Maplayer One Patch No
- tes\nhttps://www.nexon.com/maplestory/news/update/47132
-URL:https://www.nexon.com/maplestory/news/update/47132
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:2 things from v.272 - Maplayer One Patch Notes end tomorrow
-TRIGGER:-P1D
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:47132-cash-shop-transfer-end@maple-tracker
@@ -161,21 +146,19 @@ UID:post-49130-20270209T235900Z-end@maple-tracker
 DTSTAMP:20261215T155700Z
 DTSTART:20270209T225900Z
 DTEND:20270209T235900Z
-SUMMARY:Ends: 26 things from v.273 - Maplayer One Part 2 Patch Notes
+SUMMARY:Ends: 19 things from v.273 - Maplayer One Part 2 Patch Notes
 DESCRIPTION:Ultima Report\nEtherion Relics\nShadow Bounties\nBounty Coin Sh
  op\nAlliance Credit Shop\nOperation Ultima Meso Shop\nArthur’s Equipment
   Rental\nGenesis Pass Plus\nCharacter Creation Guide\nZealot’s Crucible\
- nOperation: Re-Dive\nKroma Pack\nEpisodes\nOperation: Re-Dive Dungeon\nRec
- ord Shop\nMystic Frontier Champions\nFamiliar Adventure\nOperation Ultima:
-  Chapter I\nOperation Ultima: Chapter II\nOperation Ultima: Chapter III\nS
- hadow Supplies III\nUltima Artifact Hunt\nSeason Boss: Mayrin\nHaezel’s 
- Request\nTwenteena's Re-Invasion\nMomentum Pass Plus\n\nv.273 - Maplayer O
- ne Part 2 Patch Notes (also in v.272 - Maplayer One Patch Notes)\nhttps://
- www.nexon.com/maplestory/news/update/49130
+ nOperation Ultima: Chapter I\nOperation Ultima: Chapter II\nOperation Ulti
+ ma: Chapter III\nShadow Supplies III\nUltima Artifact Hunt\nSeason Boss: M
+ ayrin\nHaezel’s Request\nTwenteena's Re-Invasion\nMomentum Pass Plus\n\n
+ v.273 - Maplayer One Part 2 Patch Notes (also in v.272 - Maplayer One Patc
+ h Notes)\nhttps://www.nexon.com/maplestory/news/update/49130
 URL:https://www.nexon.com/maplestory/news/update/49130
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:26 things from v.273 - Maplayer One Part 2 Patch Notes end tomo
+DESCRIPTION:19 things from v.273 - Maplayer One Part 2 Patch Notes end tomo
  rrow
 TRIGGER:-P1D
 END:VALARM
@@ -214,6 +197,38 @@ URL:https://www.nexon.com/maplestory/news/events/47306
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:New Recruit Support Mission ends tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-49117-20270209T235900Z-end@maple-tracker
+DTSTAMP:20261216T133001Z
+DTSTART:20270209T225900Z
+DTEND:20270209T235900Z
+SUMMARY:Ends: 5 things from Operation: Re-Dive!
+DESCRIPTION:Operation: Re-Dive\nKroma Pack\nEpisodes\nOperation: Re-Dive Du
+ ngeon\nRecord Shop\n\nOperation: Re-Dive! (also in v.273 - Maplayer One Pa
+ rt 2 Patch Notes)\nhttps://www.nexon.com/maplestory/news/events/49117
+URL:https://www.nexon.com/maplestory/news/events/49117
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:5 things from Operation: Re-Dive! end tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:post-49121-20270209T235900Z-end@maple-tracker
+DTSTAMP:20261216T133000Z
+DTSTART:20270209T225900Z
+DTEND:20270209T235900Z
+SUMMARY:Ends: 2 things from Mystic Frontier Champions Returns!
+DESCRIPTION:Mystic Frontier Champions\nFamiliar Adventure\n\nMystic Frontie
+ r Champions Returns! (also in v.273 - Maplayer One Part 2 Patch Notes)\nht
+ tps://www.nexon.com/maplestory/news/events/49121
+URL:https://www.nexon.com/maplestory/news/events/49121
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:2 things from Mystic Frontier Champions Returns! end tomorrow
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
@@ -426,51 +441,6 @@ DESCRIPTION:Rune spawn and reuse cooldown reduced.\n+100% Rune EXP buff eff
   the Event List and click ‘Participate’ to claim. Can be claimed until
   February 7\, 2027 at 11:59 PM UTC .
 TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:upcoming-reset-scrolls@maple-tracker
-DTSTAMP:20261216T020000Z
-DTSTART:20261216T020000Z
-DURATION:PT30M
-SUMMARY:HEXA Matrix and Erda Link Reset Scrolls expire
-DESCRIPTION:If you hold one\, use it before then.\nhttps://www.nexon.com/ma
- plestory/news/update/47132
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:HEXA Matrix and Erda Link Reset Scrolls expire: tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:upcoming-part-2@maple-tracker
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Maplayer One Part 2: a third set of HEXA Skill Nodes
-DESCRIPTION:Nexon has announced no cost changes and nothing for Erda Link. 
- Arrives with that day's maintenance.\nhttps://www.nexon.com/maplestory/new
- s/update/47132
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Maplayer One Part 2: a third set of HEXA Skill Nodes: tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:upcoming-world-leap-1@maple-tracker
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:First World Leap window opens
-DESCRIPTION:After maintenance\, until Wed 10 Feb 2027\, 08:59 KST.\nhttps:/
- /www.nexon.com/maplestory/news/update/47132
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:First World Leap window opens: tomorrow
-TRIGGER:-P1D
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:upcoming-gpp-seren@maple-tracker
