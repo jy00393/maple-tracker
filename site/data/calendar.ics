@@ -79,21 +79,6 @@ DESCRIPTION:v.273 - Maplayer One Part 2 Patch Notes\nhttps://www.nexon.com/
 URL:https://www.nexon.com/maplestory/news/update/49130
 END:VEVENT
 BEGIN:VEVENT
-UID:47132-cash-shop-transfer-end@maple-tracker
-DTSTAMP:20261110T153000Z
-DTSTART:20261216T130000Z
-DTEND:20261216T140000Z
-SUMMARY:Ends: Cash Shop Transfer
-DESCRIPTION:v.272 - Maplayer One Patch Notes\nhttps://www.nexon.com/maplest
- ory/news/update/47132
-URL:https://www.nexon.com/maplestory/news/update/47132
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cash Shop Transfer ends tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:49130-miracle-time-end@maple-tracker
 DTSTAMP:20261215T155700Z
 DTSTART:20261225T225900Z
