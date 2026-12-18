@@ -29,6 +29,67 @@ DESCRIPTION:v.273 - Maplayer One Part 2 Patch Notes\nhttps://www.nexon.com/
 URL:https://www.nexon.com/maplestory/news/update/49130
 END:VEVENT
 BEGIN:VEVENT
+UID:49713-accessories-emblems-hearts-rings-december-25-start@maple-tracker
+DTSTAMP:20261217T160000Z
+DTSTART:20261225T000000Z
+DURATION:PT30M
+SUMMARY:Starts: Accessories/Emblems/Hearts/Rings - December 25
+DESCRIPTION:Miracle Winter 2026!\nhttps://www.nexon.com/maplestory/news/eve
+ nts/49713
+URL:https://www.nexon.com/maplestory/news/events/49713
+END:VEVENT
+BEGIN:VEVENT
+UID:49713-primary-weapons-secondary-equipment-december-26-start@maple-track
+ er
+DTSTAMP:20261217T160000Z
+DTSTART:20261226T000000Z
+DURATION:PT30M
+SUMMARY:Starts: Primary Weapons/Secondary Equipment - December 26
+DESCRIPTION:Miracle Winter 2026!\nhttps://www.nexon.com/maplestory/news/eve
+ nts/49713
+URL:https://www.nexon.com/maplestory/news/events/49713
+END:VEVENT
+BEGIN:VEVENT
+UID:49713-tops-bottoms-outfits-capes-december-27-start@maple-tracker
+DTSTAMP:20261217T160000Z
+DTSTART:20261227T000000Z
+DURATION:PT30M
+SUMMARY:Starts: Tops/Bottoms/Outfits/Capes - December 27
+DESCRIPTION:Miracle Winter 2026!\nhttps://www.nexon.com/maplestory/news/eve
+ nts/49713
+URL:https://www.nexon.com/maplestory/news/events/49713
+END:VEVENT
+BEGIN:VEVENT
+UID:49713-hats-december-28-start@maple-tracker
+DTSTAMP:20261217T160000Z
+DTSTART:20261228T000000Z
+DURATION:PT30M
+SUMMARY:Starts: Hats - December 28
+DESCRIPTION:Miracle Winter 2026!\nhttps://www.nexon.com/maplestory/news/eve
+ nts/49713
+URL:https://www.nexon.com/maplestory/news/events/49713
+END:VEVENT
+BEGIN:VEVENT
+UID:49713-gloves-december-29-start@maple-tracker
+DTSTAMP:20261217T160000Z
+DTSTART:20261229T000000Z
+DURATION:PT30M
+SUMMARY:Starts: Gloves - December 29
+DESCRIPTION:Miracle Winter 2026!\nhttps://www.nexon.com/maplestory/news/eve
+ nts/49713
+URL:https://www.nexon.com/maplestory/news/events/49713
+END:VEVENT
+BEGIN:VEVENT
+UID:49713-shoes-december-30-start@maple-tracker
+DTSTAMP:20261217T160000Z
+DTSTART:20261230T000000Z
+DURATION:PT30M
+SUMMARY:Starts: Shoes - December 30
+DESCRIPTION:Miracle Winter 2026!\nhttps://www.nexon.com/maplestory/news/eve
+ nts/49713
+URL:https://www.nexon.com/maplestory/news/events/49713
+END:VEVENT
+BEGIN:VEVENT
 UID:49130-operation-ultima-chapter-iii-start@maple-tracker
 DTSTAMP:20261215T155700Z
 DTSTART:20270113T000000Z
@@ -90,6 +151,96 @@ URL:https://www.nexon.com/maplestory/news/update/49130
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Miracle Time ends tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:49713-accessories-emblems-hearts-rings-december-25-end@maple-tracker
+DTSTAMP:20261217T160000Z
+DTSTART:20261225T225900Z
+DTEND:20261225T235900Z
+SUMMARY:Ends: Accessories/Emblems/Hearts/Rings - December 25
+DESCRIPTION:Miracle Winter 2026!\nhttps://www.nexon.com/maplestory/news/eve
+ nts/49713
+URL:https://www.nexon.com/maplestory/news/events/49713
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Accessories/Emblems/Hearts/Rings - December 25 ends tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:49713-primary-weapons-secondary-equipment-december-26-end@maple-tracker
+DTSTAMP:20261217T160000Z
+DTSTART:20261226T225900Z
+DTEND:20261226T235900Z
+SUMMARY:Ends: Primary Weapons/Secondary Equipment - December 26
+DESCRIPTION:Miracle Winter 2026!\nhttps://www.nexon.com/maplestory/news/eve
+ nts/49713
+URL:https://www.nexon.com/maplestory/news/events/49713
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Primary Weapons/Secondary Equipment - December 26 ends tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:49713-tops-bottoms-outfits-capes-december-27-end@maple-tracker
+DTSTAMP:20261217T160000Z
+DTSTART:20261227T225900Z
+DTEND:20261227T235900Z
+SUMMARY:Ends: Tops/Bottoms/Outfits/Capes - December 27
+DESCRIPTION:Miracle Winter 2026!\nhttps://www.nexon.com/maplestory/news/eve
+ nts/49713
+URL:https://www.nexon.com/maplestory/news/events/49713
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tops/Bottoms/Outfits/Capes - December 27 ends tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:49713-hats-december-28-end@maple-tracker
+DTSTAMP:20261217T160000Z
+DTSTART:20261228T225900Z
+DTEND:20261228T235900Z
+SUMMARY:Ends: Hats - December 28
+DESCRIPTION:Miracle Winter 2026!\nhttps://www.nexon.com/maplestory/news/eve
+ nts/49713
+URL:https://www.nexon.com/maplestory/news/events/49713
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hats - December 28 ends tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:49713-gloves-december-29-end@maple-tracker
+DTSTAMP:20261217T160000Z
+DTSTART:20261229T225900Z
+DTEND:20261229T235900Z
+SUMMARY:Ends: Gloves - December 29
+DESCRIPTION:Miracle Winter 2026!\nhttps://www.nexon.com/maplestory/news/eve
+ nts/49713
+URL:https://www.nexon.com/maplestory/news/events/49713
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gloves - December 29 ends tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:49713-shoes-december-30-end@maple-tracker
+DTSTAMP:20261217T160000Z
+DTSTART:20261230T225900Z
+DTEND:20261230T235900Z
+SUMMARY:Ends: Shoes - December 30
+DESCRIPTION:Miracle Winter 2026!\nhttps://www.nexon.com/maplestory/news/eve
+ nts/49713
+URL:https://www.nexon.com/maplestory/news/events/49713
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shoes - December 30 ends tomorrow
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
@@ -426,15 +577,6 @@ DESCRIPTION:Rune spawn and reuse cooldown reduced.\n+100% Rune EXP buff eff
   the Event List and click ‘Participate’ to claim. Can be claimed until
   February 7\, 2027 at 11:59 PM UTC .
 TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:upcoming-gpp-seren@maple-tracker
-DTSTAMP:20261217T000000Z
-DTSTART:20261217T000000Z
-DURATION:PT30M
-SUMMARY:Genesis Pass Plus mission: Chosen Seren (Normal or higher)
-DESCRIPTION:Only with a Genesis Pass Plus\, after Genesis liberation.\nhttp
- s://www.nexon.com/maplestory/news/update/47132
 END:VEVENT
 BEGIN:VEVENT
 UID:upcoming-gpp-kalos@maple-tracker

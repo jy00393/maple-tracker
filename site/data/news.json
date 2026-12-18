@@ -1,6 +1,16 @@
 {
- "feedCount": 499,
+ "feedCount": 500,
  "items": [
+  {
+   "id": 49713,
+   "name": "Miracle Winter 2026!",
+   "category": "events",
+   "liveDate": "2026-12-17T16:00:00Z",
+   "summary": "Miracle Winter will take place from Friday, December 25 through Wednesday, December 30 (UTC), with each day during the event giving double Rank-Up chances for different slots of equipment!",
+   "featured": false,
+   "isClassic": false,
+   "url": "https://www.nexon.com/maplestory/news/events/49713"
+  },
   {
    "id": 50512,
    "name": "v.273 Known Issues",
@@ -1490,16 +1500,6 @@
    "featured": false,
    "isClassic": false,
    "url": "https://www.nexon.com/maplestory/news/maintenance/42501"
-  },
-  {
-   "id": 42213,
-   "name": "Cash Shop Update for July 8",
-   "category": "sale",
-   "liveDate": "2026-07-07T16:00:00Z",
-   "summary": "Premium Surprise Style Box, Royal Styles, and more!",
-   "featured": false,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/sale/42213"
   }
  ]
 }
