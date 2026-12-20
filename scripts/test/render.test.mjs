@@ -597,7 +597,9 @@ test('Progress > Level shows what Monster Park and potions are worth, and Today 
   close(mule);
   // Today: dates that have not passed are listed; a list with nothing left shows no card.
   const future = new Date(Date.now() + 9 * 86400000).toISOString();
-  const data = loadData({ upcoming: { source: 'Test source.', items: [{ id: 'a', at: future, title: 'Test patch arrives', note: 'A note.' }, { id: 'b', at: future, title: 'Challenger thing', note: 'Only there.', only: 'challenger' }, { id: 'c', at: '2020-01-01T00:00:00Z', title: 'Long gone', note: 'Old.' }] } });
+  // No live events here: their start dates also fill the list (5 rows), and the live feed changes every day, so
+  // a busy week of Nexon events pushed the test entry off the list.
+  const data = loadData({ events: { events: [] }, upcoming: { source: 'Test source.', items: [{ id: 'a', at: future, title: 'Test patch arrives', note: 'A note.' }, { id: 'b', at: future, title: 'Challenger thing', note: 'Only there.', only: 'challenger' }, { id: 'c', at: '2020-01-01T00:00:00Z', title: 'Long gone', note: 'Old.' }] } });
   const today = await show('today', data);
   const t = today.text.replace(/\s+/g, ' ');
   assert.match(t, /Coming to GMS/);
