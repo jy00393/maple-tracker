@@ -9,16 +9,6 @@ X-WR-CALDESC:Event ends\, maintenance\, Sunny Sundays\, season deadlines an
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:45386-scheduled-cash-shop-maintenance-december-17-2026@maple-tracker
-DTSTAMP:20261216T150000Z
-DTSTART:20261217T130000Z
-DTEND:20261217T160000Z
-SUMMARY:Maintenance: Scheduled Cash Shop Maintenance - December 17\, 2026
-DESCRIPTION:Scheduled Cash Shop Maintenance - December 17\, 2026\nhttps://w
- ww.nexon.com/maplestory/news/maintenance/45386
-URL:https://www.nexon.com/maplestory/news/maintenance/45386
-END:VEVENT
-BEGIN:VEVENT
 UID:49130-miracle-time-start@maple-tracker
 DTSTAMP:20261215T155700Z
 DTSTART:20261225T000000Z
