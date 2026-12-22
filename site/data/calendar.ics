@@ -438,22 +438,6 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sunny-2026-12-20@maple-tracker
-DTSTAMP:20261220T000000Z
-DTSTART:20261220T000000Z
-DTEND:20261221T000000Z
-SUMMARY:Sunny Sunday: 30% off Star Force enhancements
-DESCRIPTION:30% off Star Force enhancements\nMesos used to safeguard are no
- t eligible for the 30% discount.\n30% reduced chance of item destruction w
- hen enhancing items at 21 Stars or below\n50% off Ability resets
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sunny Sunday: 30% off Star Force enhancements: tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sunny-2026-12-27@maple-tracker
 DTSTAMP:20261227T000000Z
 DTSTART:20261227T000000Z

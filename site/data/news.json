@@ -1,6 +1,16 @@
 {
- "feedCount": 500,
+ "feedCount": 501,
  "items": [
+  {
+   "id": 50419,
+   "name": "MapleStory Official Forums Closure",
+   "category": "general",
+   "liveDate": "2026-12-21T14:00:00Z",
+   "summary": "Click here to read an update regarding the MapleStory Official Forums.",
+   "featured": false,
+   "isClassic": false,
+   "url": "https://www.nexon.com/maplestory/news/general/50419"
+  },
   {
    "id": 49713,
    "name": "Miracle Winter 2026!",
@@ -1490,16 +1500,6 @@
    "featured": false,
    "isClassic": false,
    "url": "https://www.nexon.com/maplestory/news/maintenance/42197"
-  },
-  {
-   "id": 42501,
-   "name": "[Completed]Scheduled Minor Patch Maintenance - July 9, 2026",
-   "category": "maintenance",
-   "liveDate": "2026-07-07T18:00:00Z",
-   "summary": "The maintenance has been completed and we have extended Cash Shop items in your inventory for 5 hours.",
-   "featured": false,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/maintenance/42501"
   }
  ]
 }
