@@ -9,13 +9,13 @@ X-WR-CALDESC:Event ends\, maintenance\, Sunny Sundays\, season deadlines an
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:50599-scheduled-minor-patch-december-22-2026@maple-tracker
-DTSTAMP:20261221T170000Z
+UID:50599-completed-scheduled-minor-patch-december-22-2026@maple-tracker
+DTSTAMP:20261222T102400Z
 DTSTART:20261222T130000Z
 DTEND:20261222T200000Z
 SUMMARY:Maintenance: Scheduled Minor Patch - December 22\, 2026
-DESCRIPTION:Scheduled Minor Patch - December 22\, 2026\nhttps://www.nexon.c
- om/maplestory/news/maintenance/50599
+DESCRIPTION:[Completed] Scheduled Minor Patch - December 22\, 2026\nhttps:/
+ /www.nexon.com/maplestory/news/maintenance/50599
 URL:https://www.nexon.com/maplestory/news/maintenance/50599
 END:VEVENT
 BEGIN:VEVENT

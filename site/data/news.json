@@ -1,13 +1,23 @@
 {
- "feedCount": 502,
+ "feedCount": 503,
  "items": [
   {
+   "id": 50603,
+   "name": "December 2026 Community Contest",
+   "category": "community",
+   "liveDate": "2026-12-22T10:57:00Z",
+   "summary": "Take a look at the new and upcoming Community Contests below, and be prepared to take on these challenges!",
+   "featured": false,
+   "isClassic": false,
+   "url": "https://www.nexon.com/maplestory/news/community/50603"
+  },
+  {
    "id": 50599,
-   "name": "Scheduled Minor Patch - December 22, 2026",
+   "name": "[Completed] Scheduled Minor Patch - December 22, 2026",
    "category": "maintenance",
-   "liveDate": "2026-12-21T17:00:00Z",
-   "summary": "We will be performing a scheduled minor patch starting on Tuesday, December 22, 2026 at 5:00 AM PST.",
-   "featured": true,
+   "liveDate": "2026-12-22T10:24:00Z",
+   "summary": "The maintenance has been completed and we have extended Cash Shop items in your inventory for 7 hours.",
+   "featured": false,
    "isClassic": false,
    "url": "https://www.nexon.com/maplestory/news/maintenance/50599"
   },
@@ -87,7 +97,7 @@
    "category": "maintenance",
    "liveDate": "2026-12-16T12:00:00Z",
    "summary": "MapleStory Classic World will be performing a scheduled minor patch starting on Thursday, December 17, 2026 at 5:00 AM PST.",
-   "featured": true,
+   "featured": false,
    "isClassic": true,
    "url": "https://www.nexon.com/maplestory/news/maintenance/50498"
   },
@@ -1490,16 +1500,6 @@
    "featured": true,
    "isClassic": false,
    "url": "https://www.nexon.com/maplestory/news/general/42359"
-  },
-  {
-   "id": 42333,
-   "name": "Cash Shop Update for July 15",
-   "category": "sale",
-   "liveDate": "2026-07-14T16:30:00Z",
-   "summary": "Lightning Surprise Style Box and more!",
-   "featured": false,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/sale/42333"
   }
  ]
 }
