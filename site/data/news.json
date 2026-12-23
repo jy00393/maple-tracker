@@ -1,6 +1,46 @@
 {
- "feedCount": 503,
+ "feedCount": 506,
  "items": [
+  {
+   "id": 50640,
+   "name": "[Completed] Unscheduled Quanah World Maintenance - December 22, 2026",
+   "category": "maintenance",
+   "liveDate": "2026-12-22T21:11:00Z",
+   "summary": "The maintenance has been completed.",
+   "featured": false,
+   "isClassic": false,
+   "url": "https://www.nexon.com/maplestory/news/maintenance/50640"
+  },
+  {
+   "id": 50512,
+   "name": "v.273 Known Issues",
+   "category": "maintenance",
+   "liveDate": "2026-12-22T16:07:27Z",
+   "summary": "Here you’ll find a list of known and resolved issues from the v.273 Maplayer One Part 2 update.",
+   "featured": false,
+   "isClassic": false,
+   "url": "https://www.nexon.com/maplestory/news/maintenance/50512"
+  },
+  {
+   "id": 49553,
+   "name": "MapleStory Cash Shop Update: Dec. 23",
+   "category": "sale",
+   "liveDate": "2026-12-22T16:00:00Z",
+   "summary": "Winter Surprise Style Box, Christmas Royal Styles, Holiday Permanent Outfit Packages, and more!",
+   "featured": true,
+   "isClassic": false,
+   "url": "https://www.nexon.com/maplestory/news/sale/49553"
+  },
+  {
+   "id": 49640,
+   "name": "Classic World Cash Shop Update: Dec. 23",
+   "category": "sale",
+   "liveDate": "2026-12-22T16:00:00Z",
+   "summary": "Updates to Mystery Fashion Crate and Mystery Styles!",
+   "featured": true,
+   "isClassic": true,
+   "url": "https://www.nexon.com/maplestory/news/sale/49640"
+  },
   {
    "id": 50603,
    "name": "December 2026 Community Contest",
@@ -20,16 +60,6 @@
    "featured": false,
    "isClassic": false,
    "url": "https://www.nexon.com/maplestory/news/maintenance/50599"
-  },
-  {
-   "id": 50512,
-   "name": "v.273 Known Issues",
-   "category": "maintenance",
-   "liveDate": "2026-12-21T16:51:27Z",
-   "summary": "Here you’ll find a list of known and resolved issues from the v.273 Maplayer One Part 2 update.",
-   "featured": false,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/maintenance/50512"
   },
   {
    "id": 50419,
@@ -107,7 +137,7 @@
    "category": "sale",
    "liveDate": "2026-12-15T16:00:01Z",
    "summary": "Quanah World Cash Shop, Demon, Resistance, Nova, Flora, Friends, and Transcendent Collections and more!",
-   "featured": true,
+   "featured": false,
    "isClassic": false,
    "url": "https://www.nexon.com/maplestory/news/sale/49301"
   },
@@ -117,7 +147,7 @@
    "category": "sale",
    "liveDate": "2026-12-15T16:00:00Z",
    "summary": "Holiday Mystery Fashion Crate!",
-   "featured": true,
+   "featured": false,
    "isClassic": true,
    "url": "https://www.nexon.com/maplestory/news/sale/49468"
   },
@@ -127,7 +157,7 @@
    "category": "update",
    "liveDate": "2026-12-15T15:57:00Z",
    "summary": "Click here to read the patch notes for v.273 -  Maplayer One Part 2 update.",
-   "featured": false,
+   "featured": true,
    "isClassic": false,
    "url": "https://www.nexon.com/maplestory/news/update/49130"
   },
@@ -1470,36 +1500,6 @@
    "featured": false,
    "isClassic": false,
    "url": "https://www.nexon.com/maplestory/news/maintenance/42877"
-  },
-  {
-   "id": 42364,
-   "name": "Sign Up for Global MapleStory Classic World Closed Online Test #2",
-   "category": "general",
-   "liveDate": "2026-07-16T16:00:00Z",
-   "summary": "Sign-ups for the upcoming Global MapleStory Classic World Closed Online Test #2 on August 4, 2026 are now open!",
-   "featured": true,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/general/42364"
-  },
-  {
-   "id": 42797,
-   "name": "Maple Memo: Addressing the Unique tier Familiar Boss Damage Potential",
-   "category": "general",
-   "liveDate": "2026-07-16T15:00:00Z",
-   "summary": "Click here for more details regarding the Unique tier Familiar Boss Damage Potential option.",
-   "featured": false,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/general/42797"
-  },
-  {
-   "id": 42359,
-   "name": "Try the Kinesis Demo!",
-   "category": "general",
-   "liveDate": "2026-07-15T16:00:00Z",
-   "summary": "Get a sneak preview of Kinesis' new skills and abilities with the Kinesis web demo now!",
-   "featured": true,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/general/42359"
   }
  ]
 }
