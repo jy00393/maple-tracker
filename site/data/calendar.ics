@@ -9,18 +9,6 @@ X-WR-CALDESC:Event ends\, maintenance\, Sunny Sundays\, season deadlines an
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:50640-completed-unscheduled-quanah-world-maintenance-december-22-2@mapl
- e-tracker
-DTSTAMP:20261222T211100Z
-DTSTART:20261223T043000Z
-DTEND:20261223T053000Z
-SUMMARY:Maintenance: Unscheduled Quanah World Maintenance - December 22\, 2
- 026
-DESCRIPTION:[Completed] Unscheduled Quanah World Maintenance - December 22\
- , 2026\nhttps://www.nexon.com/maplestory/news/maintenance/50640
-URL:https://www.nexon.com/maplestory/news/maintenance/50640
-END:VEVENT
-BEGIN:VEVENT
 UID:49130-miracle-time-start@maple-tracker
 DTSTAMP:20261215T155700Z
 DTSTART:20261225T000000Z
