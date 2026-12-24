@@ -2908,7 +2908,7 @@
    "name": "Scheduled Cash Shop Maintenance - December 17, 2026",
    "category": "maintenance",
    "liveDate": "2026-12-16T15:00:00Z",
-   "fetchedAt": "2026-12-24T06:10:12.697Z",
+   "fetchedAt": "2026-12-24T13:56:59.120Z",
    "pv": 7,
    "events": [
     {
@@ -6789,7 +6789,7 @@
    "name": "Operation: Re-Dive!",
    "category": "events",
    "liveDate": "2026-12-16T13:30:01Z",
-   "fetchedAt": "2026-12-24T06:10:12.697Z",
+   "fetchedAt": "2026-12-24T13:56:59.120Z",
    "pv": 7,
    "events": [
     {
@@ -6887,7 +6887,7 @@
    "name": "Mystic Frontier Champions Returns!",
    "category": "events",
    "liveDate": "2026-12-16T13:30:00Z",
-   "fetchedAt": "2026-12-24T06:10:12.697Z",
+   "fetchedAt": "2026-12-24T13:56:59.120Z",
    "pv": 7,
    "events": [
     {
@@ -6932,7 +6932,7 @@
    "name": "v.273 - Maplayer One Part 2 Patch Notes",
    "category": "update",
    "liveDate": "2026-12-15T15:57:00Z",
-   "fetchedAt": "2026-12-24T06:10:12.697Z",
+   "fetchedAt": "2026-12-24T13:56:59.120Z",
    "pv": 7,
    "events": [
     {
@@ -8675,7 +8675,7 @@
    "name": "MapleStory Cash Shop Update: Dec. 16",
    "category": "sale",
    "liveDate": "2026-12-15T16:00:01Z",
-   "fetchedAt": "2026-12-24T06:10:12.697Z",
+   "fetchedAt": "2026-12-24T13:56:59.120Z",
    "pv": 7,
    "events": [
     {
@@ -8920,39 +8920,11 @@
    "sunny": [],
    "shops": []
   },
-  "49311": {
-   "name": "[Completed] Scheduled Minor Patch - December 3, 2026",
-   "category": "maintenance",
-   "liveDate": "2026-12-03T11:54:53Z",
-   "fetchedAt": "2026-12-13T04:30:53.150Z",
-   "pv": 7,
-   "events": [
-    {
-     "id": "49311-completed-scheduled-minor-patch-december-3-2026",
-     "title": "[Completed] Scheduled Minor Patch - December 3, 2026",
-     "start": "2026-12-03T15:00:00.000Z",
-     "end": "2026-12-03T20:00:00.000Z",
-     "startApprox": false,
-     "endApprox": false,
-     "afterMaintenance": false,
-     "raw": "starting on Thursday , December 3 , 2026 at 7:00 AM PST (10:00 AM EST / 4:00 PM CET / 2:00 AM AEDT December 4). We antic",
-     "resets": [],
-     "postId": 49311,
-     "postName": "[Completed] Scheduled Minor Patch - December 3, 2026",
-     "liveDate": "2026-12-03T11:54:53Z",
-     "category": "maintenance",
-     "isClassic": false,
-     "url": "https://www.nexon.com/maplestory/news/maintenance/49311"
-    }
-   ],
-   "sunny": [],
-   "shops": []
-  },
   "49553": {
    "name": "MapleStory Cash Shop Update: Dec. 23",
    "category": "sale",
    "liveDate": "2026-12-22T16:00:00Z",
-   "fetchedAt": "2026-12-24T06:10:12.697Z",
+   "fetchedAt": "2026-12-24T13:56:59.120Z",
    "pv": 7,
    "events": [
     {
@@ -9371,7 +9343,7 @@
    "name": "Miracle Winter 2026!",
    "category": "events",
    "liveDate": "2026-12-17T16:00:00Z",
-   "fetchedAt": "2026-12-24T06:10:12.697Z",
+   "fetchedAt": "2026-12-24T13:56:59.120Z",
    "pv": 7,
    "events": [
     {
@@ -9484,7 +9456,7 @@
    "name": "Quanah World Cash Shop!",
    "category": "sale",
    "liveDate": "2026-12-14T16:00:00Z",
-   "fetchedAt": "2026-12-24T06:10:12.697Z",
+   "fetchedAt": "2026-12-24T13:56:59.120Z",
    "pv": 7,
    "events": [
     {
@@ -9529,7 +9501,7 @@
    "name": "[Completed] Scheduled Game Update - December 16, 2026",
    "category": "maintenance",
    "liveDate": "2026-12-16T13:30:52Z",
-   "fetchedAt": "2026-12-24T06:10:12.697Z",
+   "fetchedAt": "2026-12-24T13:56:59.120Z",
    "pv": 7,
    "events": [],
    "sunny": [],
@@ -9539,7 +9511,7 @@
    "name": "MapleStory Official Forums Closure",
    "category": "general",
    "liveDate": "2026-12-21T14:00:00Z",
-   "fetchedAt": "2026-12-24T06:10:12.697Z",
+   "fetchedAt": "2026-12-24T13:56:59.120Z",
    "pv": 7,
    "events": [],
    "sunny": [],
@@ -9549,7 +9521,7 @@
    "name": "[Completed] Scheduled Minor Patch - December 22, 2026",
    "category": "maintenance",
    "liveDate": "2026-12-22T10:24:00Z",
-   "fetchedAt": "2026-12-24T06:10:12.697Z",
+   "fetchedAt": "2026-12-24T13:56:59.120Z",
    "pv": 7,
    "events": [
     {
@@ -9577,7 +9549,7 @@
    "name": "[Completed] Unscheduled Quanah World Maintenance - December 22, 2026",
    "category": "maintenance",
    "liveDate": "2026-12-22T21:11:00Z",
-   "fetchedAt": "2026-12-24T06:10:12.697Z",
+   "fetchedAt": "2026-12-24T13:56:59.120Z",
    "pv": 7,
    "events": [
     {
