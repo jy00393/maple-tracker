@@ -9,26 +9,6 @@ X-WR-CALDESC:Event ends\, maintenance\, Sunny Sundays\, season deadlines an
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:49130-miracle-time-start@maple-tracker
-DTSTAMP:20261215T155700Z
-DTSTART:20261225T000000Z
-DURATION:PT30M
-SUMMARY:Starts: Miracle Time
-DESCRIPTION:v.273 - Maplayer One Part 2 Patch Notes\nhttps://www.nexon.com/
- maplestory/news/update/49130
-URL:https://www.nexon.com/maplestory/news/update/49130
-END:VEVENT
-BEGIN:VEVENT
-UID:49713-accessories-emblems-hearts-rings-december-25-start@maple-tracker
-DTSTAMP:20261217T160000Z
-DTSTART:20261225T000000Z
-DURATION:PT30M
-SUMMARY:Starts: Accessories/Emblems/Hearts/Rings - December 25
-DESCRIPTION:Miracle Winter 2026!\nhttps://www.nexon.com/maplestory/news/eve
- nts/49713
-URL:https://www.nexon.com/maplestory/news/events/49713
-END:VEVENT
-BEGIN:VEVENT
 UID:49713-primary-weapons-secondary-equipment-december-26-start@maple-track
  er
 DTSTAMP:20261217T160000Z
@@ -551,15 +531,6 @@ DESCRIPTION:Rune spawn and reuse cooldown reduced.\n+100% Rune EXP buff eff
   the Event List and click ‘Participate’ to claim. Can be claimed until
   February 7\, 2027 at 11:59 PM UTC .
 TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:upcoming-gpp-kalos@maple-tracker
-DTSTAMP:20261224T000000Z
-DTSTART:20261224T000000Z
-DURATION:PT30M
-SUMMARY:Genesis Pass Plus mission: Kalos the Guardian (Easy or higher)
-DESCRIPTION:Only with a Genesis Pass Plus\, after Genesis liberation.\nhttp
- s://www.nexon.com/maplestory/news/update/47132
 END:VEVENT
 BEGIN:VEVENT
 UID:upcoming-gpp-adversary@maple-tracker
