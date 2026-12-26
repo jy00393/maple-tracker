@@ -9,17 +9,6 @@ X-WR-CALDESC:Event ends\, maintenance\, Sunny Sundays\, season deadlines an
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:49713-primary-weapons-secondary-equipment-december-26-start@maple-track
- er
-DTSTAMP:20261217T160000Z
-DTSTART:20261226T000000Z
-DURATION:PT30M
-SUMMARY:Starts: Primary Weapons/Secondary Equipment - December 26
-DESCRIPTION:Miracle Winter 2026!\nhttps://www.nexon.com/maplestory/news/eve
- nts/49713
-URL:https://www.nexon.com/maplestory/news/events/49713
-END:VEVENT
-BEGIN:VEVENT
 UID:49713-tops-bottoms-outfits-capes-december-27-start@maple-tracker
 DTSTAMP:20261217T160000Z
 DTSTART:20261227T000000Z
