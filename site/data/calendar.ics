@@ -9,16 +9,6 @@ X-WR-CALDESC:Event ends\, maintenance\, Sunny Sundays\, season deadlines an
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:49713-gloves-december-29-start@maple-tracker
-DTSTAMP:20261217T160000Z
-DTSTART:20261229T000000Z
-DURATION:PT30M
-SUMMARY:Starts: Gloves - December 29
-DESCRIPTION:Miracle Winter 2026!\nhttps://www.nexon.com/maplestory/news/eve
- nts/49713
-URL:https://www.nexon.com/maplestory/news/events/49713
-END:VEVENT
-BEGIN:VEVENT
 UID:49713-shoes-december-30-start@maple-tracker
 DTSTAMP:20261217T160000Z
 DTSTART:20261230T000000Z
@@ -77,21 +67,6 @@ SUMMARY:Starts: Momentum Pass Plus
 DESCRIPTION:v.273 - Maplayer One Part 2 Patch Notes\nhttps://www.nexon.com/
  maplestory/news/update/49130
 URL:https://www.nexon.com/maplestory/news/update/49130
-END:VEVENT
-BEGIN:VEVENT
-UID:49713-tops-bottoms-outfits-capes-december-27-end@maple-tracker
-DTSTAMP:20261217T160000Z
-DTSTART:20261227T225900Z
-DTEND:20261227T235900Z
-SUMMARY:Ends: Tops/Bottoms/Outfits/Capes - December 27
-DESCRIPTION:Miracle Winter 2026!\nhttps://www.nexon.com/maplestory/news/eve
- nts/49713
-URL:https://www.nexon.com/maplestory/news/events/49713
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tops/Bottoms/Outfits/Capes - December 27 ends tomorrow
-TRIGGER:-P1D
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:49713-hats-december-28-end@maple-tracker
@@ -340,21 +315,6 @@ ACTION:DISPLAY
 DESCRIPTION:Luxe Sauna ends tomorrow
 TRIGGER:-P1D
 END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sunny-2026-12-27@maple-tracker
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T000000Z
-DTEND:20261228T000000Z
-SUMMARY:Sunny Sunday
-DESCRIPTION:Suspicious Fauxmiliar: Untradable\, Permanent.\nCan be claimed 
- 1 time per account.\nSelect ‘Sunny Sunday Gifts for All’ from the Even
- t List and click ‘Participate’ to claim. Can be claimed until December
-  27\, 2026 at 11:59 PM UTC.\n50% drop rate increase for Familiar Cards\n2x
-  Familiar EXP while summoned\n20% Familiar rank-up probability increase\n+
- 250% Monster Park Clear EXP\nDoes not apply to the Extreme Monster Parker 
- quest.
-TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sunny-2027-01-03@maple-tracker
