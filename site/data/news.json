@@ -1,6 +1,26 @@
 {
- "feedCount": 506,
+ "feedCount": 508,
  "items": [
+  {
+   "id": 49768,
+   "name": "MapleStory Cash Shop Update: Dec. 30",
+   "category": "sale",
+   "liveDate": "2026-12-29T16:00:01Z",
+   "summary": "Premium Surprise Style Box Update, Royal Styles Update, and more!",
+   "featured": true,
+   "isClassic": false,
+   "url": "https://www.nexon.com/maplestory/news/sale/49768"
+  },
+  {
+   "id": 49982,
+   "name": "Classic World Cash Shop Update: Dec. 30",
+   "category": "sale",
+   "liveDate": "2026-12-29T16:00:00Z",
+   "summary": "Mystery Styles Update!",
+   "featured": true,
+   "isClassic": true,
+   "url": "https://www.nexon.com/maplestory/news/sale/49982"
+  },
   {
    "id": 50640,
    "name": "[Completed] Unscheduled Quanah World Maintenance - December 22, 2026",
@@ -27,7 +47,7 @@
    "category": "sale",
    "liveDate": "2026-12-22T16:00:00Z",
    "summary": "Winter Surprise Style Box, Christmas Royal Styles, Holiday Permanent Outfit Packages, and more!",
-   "featured": true,
+   "featured": false,
    "isClassic": false,
    "url": "https://www.nexon.com/maplestory/news/sale/49553"
   },
@@ -37,7 +57,7 @@
    "category": "sale",
    "liveDate": "2026-12-22T16:00:00Z",
    "summary": "Updates to Mystery Fashion Crate and Mystery Styles!",
-   "featured": true,
+   "featured": false,
    "isClassic": true,
    "url": "https://www.nexon.com/maplestory/news/sale/49640"
   },
@@ -1480,26 +1500,6 @@
    "featured": false,
    "isClassic": false,
    "url": "https://www.nexon.com/maplestory/news/sale/42446"
-  },
-  {
-   "id": 42415,
-   "name": "[Updated 9/9] v.270 - Ride the Lightning Patch Notes",
-   "category": "update",
-   "liveDate": "2026-07-21T16:00:00Z",
-   "summary": "Click here to read the patch notes for v.270 - Ride the Lightning update.",
-   "featured": true,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/update/42415"
-  },
-  {
-   "id": 42877,
-   "name": "[Completed] Scheduled Game Update - July 22, 2026",
-   "category": "maintenance",
-   "liveDate": "2026-07-20T19:00:00Z",
-   "summary": "The maintenance has been completed and we have extended Cash Shop items in your inventory for 8 hours.",
-   "featured": false,
-   "isClassic": false,
-   "url": "https://www.nexon.com/maplestory/news/maintenance/42877"
   }
  ]
 }

@@ -9,16 +9,6 @@ X-WR-CALDESC:Event ends\, maintenance\, Sunny Sundays\, season deadlines an
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:49713-shoes-december-30-start@maple-tracker
-DTSTAMP:20261217T160000Z
-DTSTART:20261230T000000Z
-DURATION:PT30M
-SUMMARY:Starts: Shoes - December 30
-DESCRIPTION:Miracle Winter 2026!\nhttps://www.nexon.com/maplestory/news/eve
- nts/49713
-URL:https://www.nexon.com/maplestory/news/events/49713
-END:VEVENT
-BEGIN:VEVENT
 UID:49130-operation-ultima-chapter-iii-start@maple-tracker
 DTSTAMP:20261215T155700Z
 DTSTART:20270113T000000Z
@@ -67,21 +57,6 @@ SUMMARY:Starts: Momentum Pass Plus
 DESCRIPTION:v.273 - Maplayer One Part 2 Patch Notes\nhttps://www.nexon.com/
  maplestory/news/update/49130
 URL:https://www.nexon.com/maplestory/news/update/49130
-END:VEVENT
-BEGIN:VEVENT
-UID:49713-hats-december-28-end@maple-tracker
-DTSTAMP:20261217T160000Z
-DTSTART:20261228T225900Z
-DTEND:20261228T235900Z
-SUMMARY:Ends: Hats - December 28
-DESCRIPTION:Miracle Winter 2026!\nhttps://www.nexon.com/maplestory/news/eve
- nts/49713
-URL:https://www.nexon.com/maplestory/news/events/49713
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hats - December 28 ends tomorrow
-TRIGGER:-P1D
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:49713-gloves-december-29-end@maple-tracker
