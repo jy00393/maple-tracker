@@ -59,21 +59,6 @@ DESCRIPTION:v.273 - Maplayer One Part 2 Patch Notes\nhttps://www.nexon.com/
 URL:https://www.nexon.com/maplestory/news/update/49130
 END:VEVENT
 BEGIN:VEVENT
-UID:49713-gloves-december-29-end@maple-tracker
-DTSTAMP:20261217T160000Z
-DTSTART:20261229T225900Z
-DTEND:20261229T235900Z
-SUMMARY:Ends: Gloves - December 29
-DESCRIPTION:Miracle Winter 2026!\nhttps://www.nexon.com/maplestory/news/eve
- nts/49713
-URL:https://www.nexon.com/maplestory/news/events/49713
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gloves - December 29 ends tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:49713-shoes-december-30-end@maple-tracker
 DTSTAMP:20261217T160000Z
 DTSTART:20261230T225900Z
