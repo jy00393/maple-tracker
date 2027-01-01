@@ -59,21 +59,6 @@ DESCRIPTION:v.273 - Maplayer One Part 2 Patch Notes\nhttps://www.nexon.com/
 URL:https://www.nexon.com/maplestory/news/update/49130
 END:VEVENT
 BEGIN:VEVENT
-UID:49713-shoes-december-30-end@maple-tracker
-DTSTAMP:20261217T160000Z
-DTSTART:20261230T225900Z
-DTEND:20261230T235900Z
-SUMMARY:Ends: Shoes - December 30
-DESCRIPTION:Miracle Winter 2026!\nhttps://www.nexon.com/maplestory/news/eve
- nts/49713
-URL:https://www.nexon.com/maplestory/news/events/49713
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Shoes - December 30 ends tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:post-49130-20270112T235900Z-end@maple-tracker
 DTSTAMP:20261215T155700Z
 DTSTART:20270112T225900Z
@@ -375,15 +360,6 @@ DESCRIPTION:Rune spawn and reuse cooldown reduced.\n+100% Rune EXP buff eff
   the Event List and click ‘Participate’ to claim. Can be claimed until
   February 7\, 2027 at 11:59 PM UTC .
 TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:upcoming-gpp-adversary@maple-tracker
-DTSTAMP:20261231T000000Z
-DTSTART:20261231T000000Z
-DURATION:PT30M
-SUMMARY:Genesis Pass Plus mission: First Adversary (Easy or higher)
-DESCRIPTION:Only with a Genesis Pass Plus\, after Genesis liberation.\nhttp
- s://www.nexon.com/maplestory/news/update/47132
 END:VEVENT
 BEGIN:VEVENT
 UID:upcoming-gpp-kaling@maple-tracker
